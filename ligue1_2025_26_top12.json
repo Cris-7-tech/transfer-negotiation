@@ -1,0 +1,1671 @@
+{
+  "meta": {
+    "source": "transfermarkt.com",
+    "league": "Ligue 1",
+    "season": "2025/26",
+    "saisonId": 2025,
+    "clubs": 18,
+    "playersPerClub": 12,
+    "selection": "top 12 players by market value per club",
+    "currency": "EUR",
+    "note": "Market values are the ones currently displayed on the 2025/26 (saison_id=2025) squad pages. Players who changed club mid-season can appear in two clubs' 25/26 squad lists. Where several players share the value at the 12th slot, only 12 rows are kept."
+  },
+  "data": [
+    {
+      "club": "Paris Saint-Germain",
+      "clubId": 583,
+      "slug": "fc-paris-saint-germain",
+      "sourceUrl": "https://www.transfermarkt.com/fc-paris-saint-germain/kader/verein/583/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Vitinha",
+          "position": "Defensive Midfield",
+          "marketValue": "140.00m",
+          "marketValueEUR": 140000000
+        },
+        {
+          "rank": 2,
+          "player": "João Neves",
+          "position": "Central Midfield",
+          "marketValue": "140.00m",
+          "marketValueEUR": 140000000
+        },
+        {
+          "rank": 3,
+          "player": "Khvicha Kvaratskhelia",
+          "position": "Left Winger",
+          "marketValue": "140.00m",
+          "marketValueEUR": 140000000
+        },
+        {
+          "rank": 4,
+          "player": "Désiré Doué",
+          "position": "Right Winger",
+          "marketValue": "120.00m",
+          "marketValueEUR": 120000000
+        },
+        {
+          "rank": 5,
+          "player": "Ousmane Dembélé",
+          "position": "Centre-Forward",
+          "marketValue": "100.00m",
+          "marketValueEUR": 100000000
+        },
+        {
+          "rank": 6,
+          "player": "Willian Pacho",
+          "position": "Centre-Back",
+          "marketValue": "80.00m",
+          "marketValueEUR": 80000000
+        },
+        {
+          "rank": 7,
+          "player": "Nuno Mendes",
+          "position": "Left-Back",
+          "marketValue": "80.00m",
+          "marketValueEUR": 80000000
+        },
+        {
+          "rank": 8,
+          "player": "Achraf Hakimi",
+          "position": "Right-Back",
+          "marketValue": "80.00m",
+          "marketValueEUR": 80000000
+        },
+        {
+          "rank": 9,
+          "player": "Warren Zaïre-Emery",
+          "position": "Central Midfield",
+          "marketValue": "80.00m",
+          "marketValueEUR": 80000000
+        },
+        {
+          "rank": 10,
+          "player": "Bradley Barcola",
+          "position": "Left Winger",
+          "marketValue": "70.00m",
+          "marketValueEUR": 70000000
+        },
+        {
+          "rank": 11,
+          "player": "Ilya Zabarnyi",
+          "position": "Centre-Back",
+          "marketValue": "40.00m",
+          "marketValueEUR": 40000000
+        },
+        {
+          "rank": 12,
+          "player": "Senny Mayulu",
+          "position": "Central Midfield",
+          "marketValue": "40.00m",
+          "marketValueEUR": 40000000
+        }
+      ]
+    },
+    {
+      "club": "Olympique Marseille",
+      "clubId": 244,
+      "slug": "olympique-marseille",
+      "sourceUrl": "https://www.transfermarkt.com/olympique-marseille/kader/verein/244/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Mason Greenwood",
+          "position": "Right Winger",
+          "marketValue": "55.00m",
+          "marketValueEUR": 55000000
+        },
+        {
+          "rank": 2,
+          "player": "Ethan Nwaneri",
+          "position": "Attacking Midfield",
+          "marketValue": "35.00m",
+          "marketValueEUR": 35000000
+        },
+        {
+          "rank": 3,
+          "player": "Igor Paixão",
+          "position": "Left Winger",
+          "marketValue": "35.00m",
+          "marketValueEUR": 35000000
+        },
+        {
+          "rank": 4,
+          "player": "Jonathan Rowe",
+          "position": "Left Winger",
+          "marketValue": "28.00m",
+          "marketValueEUR": 28000000
+        },
+        {
+          "rank": 5,
+          "player": "Amine Gouiri",
+          "position": "Centre-Forward",
+          "marketValue": "28.00m",
+          "marketValueEUR": 28000000
+        },
+        {
+          "rank": 6,
+          "player": "Quinten Timber",
+          "position": "Central Midfield",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 7,
+          "player": "Timothy Weah",
+          "position": "Right-Back",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 8,
+          "player": "Arthur Vermeeren",
+          "position": "Defensive Midfield",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 9,
+          "player": "Leonardo Balerdi",
+          "position": "Centre-Back",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 10,
+          "player": "Facundo Medina",
+          "position": "Centre-Back",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 11,
+          "player": "Adrien Rabiot",
+          "position": "Central Midfield",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 12,
+          "player": "Matt O'Riley",
+          "position": "Central Midfield",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        }
+      ]
+    },
+    {
+      "club": "RC Strasbourg Alsace",
+      "clubId": 667,
+      "slug": "rc-strassburg-alsace",
+      "sourceUrl": "https://www.transfermarkt.com/rc-strassburg-alsace/kader/verein/667/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Valentín Barco",
+          "position": "Central Midfield",
+          "marketValue": "40.00m",
+          "marketValueEUR": 40000000
+        },
+        {
+          "rank": 2,
+          "player": "Joaquín Panichelli",
+          "position": "Centre-Forward",
+          "marketValue": "35.00m",
+          "marketValueEUR": 35000000
+        },
+        {
+          "rank": 3,
+          "player": "Dilane Bakwa",
+          "position": "Right Winger",
+          "marketValue": "28.00m",
+          "marketValueEUR": 28000000
+        },
+        {
+          "rank": 4,
+          "player": "Mike Penders",
+          "position": "Goalkeeper",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 5,
+          "player": "Diego Moreira",
+          "position": "Left Midfield",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 6,
+          "player": "Julio Enciso",
+          "position": "Attacking Midfield",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 7,
+          "player": "Emmanuel Emegha",
+          "position": "Centre-Forward",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 8,
+          "player": "Mamadou Sarr",
+          "position": "Centre-Back",
+          "marketValue": "22.00m",
+          "marketValueEUR": 22000000
+        },
+        {
+          "rank": 9,
+          "player": "Samir El Mourabet",
+          "position": "Central Midfield",
+          "marketValue": "22.00m",
+          "marketValueEUR": 22000000
+        },
+        {
+          "rank": 10,
+          "player": "Martial Godo",
+          "position": "Left Winger",
+          "marketValue": "22.00m",
+          "marketValueEUR": 22000000
+        },
+        {
+          "rank": 11,
+          "player": "Ismaël Doukouré",
+          "position": "Centre-Back",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 12,
+          "player": "Guéla Doué",
+          "position": "Right-Back",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        }
+      ]
+    },
+    {
+      "club": "AS Monaco",
+      "clubId": 162,
+      "slug": "as-monaco",
+      "sourceUrl": "https://www.transfermarkt.com/as-monaco/kader/verein/162/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Maghnes Akliouche",
+          "position": "Right Winger",
+          "marketValue": "50.00m",
+          "marketValueEUR": 50000000
+        },
+        {
+          "rank": 2,
+          "player": "Lamine Camara",
+          "position": "Central Midfield",
+          "marketValue": "40.00m",
+          "marketValueEUR": 40000000
+        },
+        {
+          "rank": 3,
+          "player": "Folarin Balogun",
+          "position": "Centre-Forward",
+          "marketValue": "40.00m",
+          "marketValueEUR": 40000000
+        },
+        {
+          "rank": 4,
+          "player": "Denis Zakaria",
+          "position": "Defensive Midfield",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 5,
+          "player": "Wilfried Singo",
+          "position": "Right-Back",
+          "marketValue": "23.00m",
+          "marketValueEUR": 23000000
+        },
+        {
+          "rank": 6,
+          "player": "Simon Adingra",
+          "position": "Left Winger",
+          "marketValue": "22.00m",
+          "marketValueEUR": 22000000
+        },
+        {
+          "rank": 7,
+          "player": "Eliesse Ben Seghir",
+          "position": "Left Winger",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 8,
+          "player": "Vanderson",
+          "position": "Right-Back",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 9,
+          "player": "Aladji Bamba",
+          "position": "Defensive Midfield",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 10,
+          "player": "Aleksandr Golovin",
+          "position": "Attacking Midfield",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 11,
+          "player": "Christian Mawissa",
+          "position": "Centre-Back",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 12,
+          "player": "Jordan Teze",
+          "position": "Right-Back",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        }
+      ]
+    },
+    {
+      "club": "Olympique Lyon",
+      "clubId": 1041,
+      "slug": "olympique-lyon",
+      "sourceUrl": "https://www.transfermarkt.com/olympique-lyon/kader/verein/1041/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Endrick",
+          "position": "Centre-Forward",
+          "marketValue": "40.00m",
+          "marketValueEUR": 40000000
+        },
+        {
+          "rank": 2,
+          "player": "Tyler Morton",
+          "position": "Defensive Midfield",
+          "marketValue": "30.00m",
+          "marketValueEUR": 30000000
+        },
+        {
+          "rank": 3,
+          "player": "Malick Fofana",
+          "position": "Left Winger",
+          "marketValue": "30.00m",
+          "marketValueEUR": 30000000
+        },
+        {
+          "rank": 4,
+          "player": "Georges Mikautadze",
+          "position": "Centre-Forward",
+          "marketValue": "30.00m",
+          "marketValueEUR": 30000000
+        },
+        {
+          "rank": 5,
+          "player": "Pavel Sulc",
+          "position": "Attacking Midfield",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 6,
+          "player": "Afonso Moreira",
+          "position": "Left Winger",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 7,
+          "player": "Moussa Niakhaté",
+          "position": "Centre-Back",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 8,
+          "player": "Khalis Merah",
+          "position": "Central Midfield",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 9,
+          "player": "Noah Nartey",
+          "position": "Attacking Midfield",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 10,
+          "player": "Saël Kumbedi",
+          "position": "Right-Back",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 11,
+          "player": "Abner",
+          "position": "Left-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 12,
+          "player": "Ainsley Maitland-Niles",
+          "position": "Right-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        }
+      ]
+    },
+    {
+      "club": "Stade Rennais FC",
+      "clubId": 273,
+      "slug": "fc-stade-rennes",
+      "sourceUrl": "https://www.transfermarkt.com/fc-stade-rennes/kader/verein/273/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Jérémy Jacquet",
+          "position": "Centre-Back",
+          "marketValue": "55.00m",
+          "marketValueEUR": 55000000
+        },
+        {
+          "rank": 2,
+          "player": "Estéban Lepaul",
+          "position": "Centre-Forward",
+          "marketValue": "35.00m",
+          "marketValueEUR": 35000000
+        },
+        {
+          "rank": 3,
+          "player": "Kader Meïté",
+          "position": "Centre-Forward",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 4,
+          "player": "Quentin Merlin",
+          "position": "Left-Back",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 5,
+          "player": "Breel Embolo",
+          "position": "Centre-Forward",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 6,
+          "player": "Lilian Brassier",
+          "position": "Centre-Back",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 7,
+          "player": "Anthony Rouault",
+          "position": "Centre-Back",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 8,
+          "player": "Abdelhamid Ait Boudlal",
+          "position": "Centre-Back",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 9,
+          "player": "Jordan James",
+          "position": "Central Midfield",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 10,
+          "player": "Mahdi Camara",
+          "position": "Central Midfield",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 11,
+          "player": "Fabian Rieder",
+          "position": "Attacking Midfield",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 12,
+          "player": "Sebastian Szymański",
+          "position": "Attacking Midfield",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        }
+      ]
+    },
+    {
+      "club": "LOSC Lille",
+      "clubId": 1082,
+      "slug": "losc-lille",
+      "sourceUrl": "https://www.transfermarkt.com/losc-lille/kader/verein/1082/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Ayyoub Bouaddi",
+          "position": "Defensive Midfield",
+          "marketValue": "50.00m",
+          "marketValueEUR": 50000000
+        },
+        {
+          "rank": 2,
+          "player": "Matias Fernandez-Pardo",
+          "position": "Centre-Forward",
+          "marketValue": "35.00m",
+          "marketValueEUR": 35000000
+        },
+        {
+          "rank": 3,
+          "player": "Nathan Ngoy",
+          "position": "Centre-Back",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 4,
+          "player": "Hákon Arnar Haraldsson",
+          "position": "Attacking Midfield",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 5,
+          "player": "Hamza Igamane",
+          "position": "Centre-Forward",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 6,
+          "player": "Alexsandro",
+          "position": "Centre-Back",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 7,
+          "player": "Ngal'ayel Mukau",
+          "position": "Defensive Midfield",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 8,
+          "player": "Berke Özer",
+          "position": "Goalkeeper",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 9,
+          "player": "Tiago Santos",
+          "position": "Right-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 10,
+          "player": "Félix Correia",
+          "position": "Left Winger",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 11,
+          "player": "Edon Zhegrova",
+          "position": "Right Winger",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 12,
+          "player": "Osame Sahraoui",
+          "position": "Left Winger",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        }
+      ]
+    },
+    {
+      "club": "RC Lens",
+      "clubId": 826,
+      "slug": "rc-lens",
+      "sourceUrl": "https://www.transfermarkt.com/rc-lens/kader/verein/826/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Mamadou Sangaré",
+          "position": "Central Midfield",
+          "marketValue": "40.00m",
+          "marketValueEUR": 40000000
+        },
+        {
+          "rank": 2,
+          "player": "Robin Risser",
+          "position": "Goalkeeper",
+          "marketValue": "30.00m",
+          "marketValueEUR": 30000000
+        },
+        {
+          "rank": 3,
+          "player": "Samson Baidoo",
+          "position": "Centre-Back",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 4,
+          "player": "Malang Sarr",
+          "position": "Centre-Back",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 5,
+          "player": "Ismaëlo Ganiou",
+          "position": "Centre-Back",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 6,
+          "player": "Andy Diouf",
+          "position": "Central Midfield",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 7,
+          "player": "Odsonne Édouard",
+          "position": "Centre-Forward",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 8,
+          "player": "Allan Saint-Maximin",
+          "position": "Left Winger",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 9,
+          "player": "Saud Abdulhamid",
+          "position": "Right-Back",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        },
+        {
+          "rank": 10,
+          "player": "Matthieu Udol",
+          "position": "Left-Back",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 11,
+          "player": "Andrija Bulatovic",
+          "position": "Central Midfield",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 12,
+          "player": "Rayan Fofana",
+          "position": "Centre-Forward",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        }
+      ]
+    },
+    {
+      "club": "OGC Nice",
+      "clubId": 417,
+      "slug": "ogc-nizza",
+      "sourceUrl": "https://www.transfermarkt.com/ogc-nizza/kader/verein/417/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Elye Wahi",
+          "position": "Centre-Forward",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 2,
+          "player": "Sofiane Diop",
+          "position": "Left Winger",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 3,
+          "player": "Mohamed-Ali Cho",
+          "position": "Right Winger",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 4,
+          "player": "Hicham Boudaoui",
+          "position": "Central Midfield",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 5,
+          "player": "Juma Bah",
+          "position": "Centre-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 6,
+          "player": "Antoine Mendy",
+          "position": "Centre-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 7,
+          "player": "Kojo Peprah Oppong",
+          "position": "Centre-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 8,
+          "player": "Melvin Bard",
+          "position": "Left-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 9,
+          "player": "Badredine Bouanani",
+          "position": "Right Winger",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 10,
+          "player": "Pablo Rosario",
+          "position": "Defensive Midfield",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 11,
+          "player": "Jérémie Boga",
+          "position": "Left Winger",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 12,
+          "player": "Terem Moffi",
+          "position": "Centre-Forward",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        }
+      ]
+    },
+    {
+      "club": "FC Toulouse",
+      "clubId": 415,
+      "slug": "fc-toulouse",
+      "sourceUrl": "https://www.transfermarkt.com/fc-toulouse/kader/verein/415/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Jaydee Canvot",
+          "position": "Centre-Back",
+          "marketValue": "28.00m",
+          "marketValueEUR": 28000000
+        },
+        {
+          "rank": 2,
+          "player": "Charlie Cresswell",
+          "position": "Centre-Back",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 3,
+          "player": "Guillaume Restes",
+          "position": "Goalkeeper",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 4,
+          "player": "Dayann Méthalie",
+          "position": "Left-Back",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 5,
+          "player": "Yann Gboho",
+          "position": "Left Winger",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 6,
+          "player": "Alexis Vossah",
+          "position": "Central Midfield",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 7,
+          "player": "Pape Demba Diop",
+          "position": "Central Midfield",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        },
+        {
+          "rank": 8,
+          "player": "Cristian Cásseres Jr.",
+          "position": "Central Midfield",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        },
+        {
+          "rank": 9,
+          "player": "Emersonn",
+          "position": "Centre-Forward",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 10,
+          "player": "Mark McKenzie",
+          "position": "Centre-Back",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 11,
+          "player": "Santiago Hidalgo",
+          "position": "Centre-Forward",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 12,
+          "player": "Rasmus Nicolaisen",
+          "position": "Centre-Back",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        }
+      ]
+    },
+    {
+      "club": "Paris FC",
+      "clubId": 10004,
+      "slug": "paris-fc",
+      "sourceUrl": "https://www.transfermarkt.com/paris-fc/kader/verein/10004/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Rudy Matondo",
+          "position": "Central Midfield",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 2,
+          "player": "Diego Coppola",
+          "position": "Centre-Back",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 3,
+          "player": "Marshall Munetsi",
+          "position": "Central Midfield",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 4,
+          "player": "Ilan Kebbal",
+          "position": "Right Winger",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 5,
+          "player": "Otávio",
+          "position": "Centre-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 6,
+          "player": "Nhoa Sangui",
+          "position": "Left-Back",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 7,
+          "player": "Moustapha Mbow",
+          "position": "Centre-Back",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        },
+        {
+          "rank": 8,
+          "player": "Moses Simon",
+          "position": "Left Winger",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 9,
+          "player": "Luca Koleosho",
+          "position": "Right Winger",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 10,
+          "player": "Obed Nkambadio",
+          "position": "Goalkeeper",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 11,
+          "player": "Maxime Lopez",
+          "position": "Defensive Midfield",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 12,
+          "player": "Willem Geubbels",
+          "position": "Centre-Forward",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        }
+      ]
+    },
+    {
+      "club": "Angers SCO",
+      "clubId": 1420,
+      "slug": "sco-angers",
+      "sourceUrl": "https://www.transfermarkt.com/sco-angers/kader/verein/1420/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Estéban Lepaul",
+          "position": "Centre-Forward",
+          "marketValue": "35.00m",
+          "marketValueEUR": 35000000
+        },
+        {
+          "rank": 2,
+          "player": "Sidiki Chérif",
+          "position": "Centre-Forward",
+          "marketValue": "18.00m",
+          "marketValueEUR": 18000000
+        },
+        {
+          "rank": 3,
+          "player": "Prosper Peter",
+          "position": "Centre-Forward",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 4,
+          "player": "Jacques Ekomié",
+          "position": "Left-Back",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        },
+        {
+          "rank": 5,
+          "player": "Ousmane Camara",
+          "position": "Centre-Back",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 6,
+          "player": "Yassin Belkhdim",
+          "position": "Central Midfield",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 7,
+          "player": "Hervé Koffi",
+          "position": "Goalkeeper",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 8,
+          "player": "Himad Abdelli",
+          "position": "Central Midfield",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 9,
+          "player": "Lilian Raolisoa",
+          "position": "Right-Back",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 10,
+          "player": "Louis Mouton",
+          "position": "Attacking Midfield",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 11,
+          "player": "Amine Sbaï",
+          "position": "Left Winger",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 12,
+          "player": "Emmanuel Biumla",
+          "position": "Centre-Back",
+          "marketValue": "2.50m",
+          "marketValueEUR": 2500000
+        }
+      ]
+    },
+    {
+      "club": "FC Lorient",
+      "clubId": 1158,
+      "slug": "fc-lorient",
+      "sourceUrl": "https://www.transfermarkt.com/fc-lorient/kader/verein/1158/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Arthur Avom",
+          "position": "Central Midfield",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 2,
+          "player": "Arsène Kouassi",
+          "position": "Left-Back",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 3,
+          "player": "Pablo Pagis",
+          "position": "Left Winger",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 4,
+          "player": "Bamba Dieng",
+          "position": "Centre-Forward",
+          "marketValue": "15.00m",
+          "marketValueEUR": 15000000
+        },
+        {
+          "rank": 5,
+          "player": "Montassar Talbi",
+          "position": "Centre-Back",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 6,
+          "player": "Bamo Meïté",
+          "position": "Centre-Back",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 7,
+          "player": "Jean-Victor Makengo",
+          "position": "Attacking Midfield",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 8,
+          "player": "Darlin Yongwa",
+          "position": "Left-Back",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 9,
+          "player": "Théo Le Bris",
+          "position": "Right Midfield",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 10,
+          "player": "Abdoulaye Faye",
+          "position": "Centre-Back",
+          "marketValue": "4.50m",
+          "marketValueEUR": 4500000
+        },
+        {
+          "rank": 11,
+          "player": "Sambou Soumano",
+          "position": "Centre-Forward",
+          "marketValue": "3.50m",
+          "marketValueEUR": 3500000
+        },
+        {
+          "rank": 12,
+          "player": "Noah Cadiou",
+          "position": "Central Midfield",
+          "marketValue": "3.00m",
+          "marketValueEUR": 3000000
+        }
+      ]
+    },
+    {
+      "club": "FC Nantes",
+      "clubId": 995,
+      "slug": "fc-nantes",
+      "sourceUrl": "https://www.transfermarkt.com/fc-nantes/kader/verein/995/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Tylel Tati",
+          "position": "Centre-Back",
+          "marketValue": "25.00m",
+          "marketValueEUR": 25000000
+        },
+        {
+          "rank": 2,
+          "player": "Matthis Abline",
+          "position": "Centre-Forward",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 3,
+          "player": "Louis Leroux",
+          "position": "Attacking Midfield",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 4,
+          "player": "Johann Lepenant",
+          "position": "Defensive Midfield",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 5,
+          "player": "Herba Guirassy",
+          "position": "Left Winger",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 6,
+          "player": "Junior Mwanga",
+          "position": "Defensive Midfield",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 7,
+          "player": "Dehmaine Tabibou",
+          "position": "Central Midfield",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 8,
+          "player": "Mostafa Mohamed",
+          "position": "Centre-Forward",
+          "marketValue": "3.50m",
+          "marketValueEUR": 3500000
+        },
+        {
+          "rank": 9,
+          "player": "Mayckel Lahdo",
+          "position": "Right Winger",
+          "marketValue": "2.70m",
+          "marketValueEUR": 2700000
+        },
+        {
+          "rank": 10,
+          "player": "Ali Youssif",
+          "position": "Centre-Back",
+          "marketValue": "2.50m",
+          "marketValueEUR": 2500000
+        },
+        {
+          "rank": 11,
+          "player": "Nicolas Cozza",
+          "position": "Centre-Back",
+          "marketValue": "2.50m",
+          "marketValueEUR": 2500000
+        },
+        {
+          "rank": 12,
+          "player": "Abakar Sylla",
+          "position": "Centre-Back",
+          "marketValue": "2.50m",
+          "marketValueEUR": 2500000
+        }
+      ]
+    },
+    {
+      "club": "AJ Auxerre",
+      "clubId": 290,
+      "slug": "aj-auxerre",
+      "sourceUrl": "https://www.transfermarkt.com/aj-auxerre/kader/verein/290/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Rudy Matondo",
+          "position": "Central Midfield",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 2,
+          "player": "Kévin Danois",
+          "position": "Central Midfield",
+          "marketValue": "20.00m",
+          "marketValueEUR": 20000000
+        },
+        {
+          "rank": 3,
+          "player": "Lassine Sinayoko",
+          "position": "Centre-Forward",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 4,
+          "player": "Clément Akpa",
+          "position": "Centre-Back",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        },
+        {
+          "rank": 5,
+          "player": "Ibrahim Osman",
+          "position": "Left Winger",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 6,
+          "player": "Sinaly Diomandé",
+          "position": "Centre-Back",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 7,
+          "player": "Danny Namaso",
+          "position": "Left Winger",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 8,
+          "player": "Bryan Okoh",
+          "position": "Centre-Back",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 9,
+          "player": "Gideon Mensah",
+          "position": "Left-Back",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 10,
+          "player": "Elisha Owusu",
+          "position": "Defensive Midfield",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 11,
+          "player": "Romain Faivre",
+          "position": "Attacking Midfield",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 12,
+          "player": "Sékou Mara",
+          "position": "Centre-Forward",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        }
+      ]
+    },
+    {
+      "club": "Stade Brestois 29",
+      "clubId": 3911,
+      "slug": "stade-brest-29",
+      "sourceUrl": "https://www.transfermarkt.com/stade-brest-29/kader/verein/3911/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Kamory Doumbia",
+          "position": "Attacking Midfield",
+          "marketValue": "9.00m",
+          "marketValueEUR": 9000000
+        },
+        {
+          "rank": 2,
+          "player": "Joris Chotard",
+          "position": "Defensive Midfield",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 3,
+          "player": "Romain Del Castillo",
+          "position": "Right Winger",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 4,
+          "player": "Junior Diaz",
+          "position": "Centre-Back",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 5,
+          "player": "Soumaïla Coulibaly",
+          "position": "Centre-Back",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 6,
+          "player": "Bradley Locko",
+          "position": "Left-Back",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 7,
+          "player": "Hugo Magnetti",
+          "position": "Central Midfield",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 8,
+          "player": "Junior Dina Ebimbe",
+          "position": "Right Midfield",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 9,
+          "player": "Daouda Guindo",
+          "position": "Left-Back",
+          "marketValue": "4.50m",
+          "marketValueEUR": 4500000
+        },
+        {
+          "rank": 10,
+          "player": "Pierre Lees-Melou",
+          "position": "Defensive Midfield",
+          "marketValue": "4.50m",
+          "marketValueEUR": 4500000
+        },
+        {
+          "rank": 11,
+          "player": "Grégoire Coudert",
+          "position": "Goalkeeper",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 12,
+          "player": "Brendan Chardonnet",
+          "position": "Centre-Back",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        }
+      ]
+    },
+    {
+      "club": "FC Metz",
+      "clubId": 347,
+      "slug": "fc-metz",
+      "sourceUrl": "https://www.transfermarkt.com/fc-metz/kader/verein/347/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Brian Madjo",
+          "position": "Centre-Forward",
+          "marketValue": "12.00m",
+          "marketValueEUR": 12000000
+        },
+        {
+          "rank": 2,
+          "player": "Believe Munongo",
+          "position": "Central Midfield",
+          "marketValue": "10.00m",
+          "marketValueEUR": 10000000
+        },
+        {
+          "rank": 3,
+          "player": "Idrissa Gueye",
+          "position": "Centre-Forward",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 4,
+          "player": "Sadibou Sané",
+          "position": "Centre-Back",
+          "marketValue": "7.00m",
+          "marketValueEUR": 7000000
+        },
+        {
+          "rank": 5,
+          "player": "Alpha Touré",
+          "position": "Defensive Midfield",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 6,
+          "player": "Gauthier Hein",
+          "position": "Right Winger",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 7,
+          "player": "Nathan Mbala",
+          "position": "Centre-Forward",
+          "marketValue": "4.50m",
+          "marketValueEUR": 4500000
+        },
+        {
+          "rank": 8,
+          "player": "Boubacar Traoré",
+          "position": "Defensive Midfield",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 9,
+          "player": "Habib Diallo",
+          "position": "Centre-Forward",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 10,
+          "player": "Lucas Michal",
+          "position": "Left Winger",
+          "marketValue": "3.50m",
+          "marketValueEUR": 3500000
+        },
+        {
+          "rank": 11,
+          "player": "Terry Yegbe",
+          "position": "Centre-Back",
+          "marketValue": "3.00m",
+          "marketValueEUR": 3000000
+        },
+        {
+          "rank": 12,
+          "player": "Cheikh Sabaly",
+          "position": "Left Winger",
+          "marketValue": "3.00m",
+          "marketValueEUR": 3000000
+        }
+      ]
+    },
+    {
+      "club": "Le Havre AC",
+      "clubId": 738,
+      "slug": "ac-le-havre",
+      "sourceUrl": "https://www.transfermarkt.com/ac-le-havre/kader/verein/738/plus/1?saison_id=2025",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Arouna Sangante",
+          "position": "Centre-Back",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 2,
+          "player": "Rassoul Ndiaye",
+          "position": "Central Midfield",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 3,
+          "player": "Issa Soumaré",
+          "position": "Left Winger",
+          "marketValue": "8.00m",
+          "marketValueEUR": 8000000
+        },
+        {
+          "rank": 4,
+          "player": "Lucas Gourna-Douath",
+          "position": "Defensive Midfield",
+          "marketValue": "6.00m",
+          "marketValueEUR": 6000000
+        },
+        {
+          "rank": 5,
+          "player": "Ayumu Seko",
+          "position": "Centre-Back",
+          "marketValue": "5.00m",
+          "marketValueEUR": 5000000
+        },
+        {
+          "rank": 6,
+          "player": "Simon Ebonog",
+          "position": "Central Midfield",
+          "marketValue": "4.50m",
+          "marketValueEUR": 4500000
+        },
+        {
+          "rank": 7,
+          "player": "Stephan Zagadou",
+          "position": "Centre-Back",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 8,
+          "player": "Yassine Kechta",
+          "position": "Central Midfield",
+          "marketValue": "4.00m",
+          "marketValueEUR": 4000000
+        },
+        {
+          "rank": 9,
+          "player": "Gautier Lloris",
+          "position": "Centre-Back",
+          "marketValue": "3.00m",
+          "marketValueEUR": 3000000
+        },
+        {
+          "rank": 10,
+          "player": "Kenny Quetant",
+          "position": "Centre-Forward",
+          "marketValue": "3.00m",
+          "marketValueEUR": 3000000
+        },
+        {
+          "rank": 11,
+          "player": "Étienne Youté Kinkoué",
+          "position": "Centre-Back",
+          "marketValue": "2.50m",
+          "marketValueEUR": 2500000
+        },
+        {
+          "rank": 12,
+          "player": "Yanis Zouaoui",
+          "position": "Left-Back",
+          "marketValue": "2.50m",
+          "marketValueEUR": 2500000
+        }
+      ]
+    }
+  ]
+}

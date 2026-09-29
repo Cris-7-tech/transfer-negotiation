@@ -1,0 +1,2788 @@
+{
+ "league": "西甲",
+ "leagueZh": "西班牙甲级联赛",
+ "season": "2025/26",
+ "valueAsOf": "2026-06-05",
+ "clubs": [
+  {
+   "clubZh": "皇家马德里",
+   "club": "Real Madrid",
+   "clubId": 418,
+   "players": [
+    {
+     "no": 10,
+     "name": "Kylian Mbappé",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 27,
+     "nat": "法国",
+     "natRaw": "France, Cameroon",
+     "valueEur": 180000000,
+     "valueText": "€180.00m"
+    },
+    {
+     "no": 7,
+     "name": "Vinicius Junior",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "巴西",
+     "natRaw": "Brazil, Spain",
+     "valueEur": 140000000,
+     "valueText": "€140.00m"
+    },
+    {
+     "no": 5,
+     "name": "Jude Bellingham",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "英格兰",
+     "natRaw": "England, Ireland",
+     "valueEur": 130000000,
+     "valueText": "€130.00m"
+    },
+    {
+     "no": 8,
+     "name": "Federico Valverde",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay, Spain",
+     "valueEur": 90000000,
+     "valueText": "€90.00m"
+    },
+    {
+     "no": 15,
+     "name": "Arda Güler",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 21,
+     "nat": "土耳其",
+     "natRaw": "Türkiye",
+     "valueEur": 90000000,
+     "valueText": "€90.00m"
+    },
+    {
+     "no": 14,
+     "name": "Aurélien Tchouaméni",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 26,
+     "nat": "法国",
+     "natRaw": "France, Cameroon",
+     "valueEur": 70000000,
+     "valueText": "€70.00m"
+    },
+    {
+     "no": 24,
+     "name": "Dean Huijsen",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "西班牙",
+     "natRaw": "Spain, Netherlands",
+     "valueEur": 60000000,
+     "valueText": "€60.00m"
+    },
+    {
+     "no": 12,
+     "name": "Trent Alexander-Arnold",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 27,
+     "nat": "英格兰",
+     "natRaw": "England",
+     "valueEur": 60000000,
+     "valueText": "€60.00m"
+    },
+    {
+     "no": 6,
+     "name": "Eduardo Camavinga",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, Congo",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 18,
+     "name": "Álvaro Carreras",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 11,
+     "name": "Rodrygo",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 25,
+     "nat": "巴西",
+     "natRaw": "Brazil, Spain",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    },
+    {
+     "no": 30,
+     "name": "Franco Mastantuono",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 18,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "巴塞罗那",
+   "club": "FC Barcelona",
+   "clubId": 131,
+   "players": [
+    {
+     "no": 10,
+     "name": "Lamine Yamal",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 18,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 200000000,
+     "valueText": "€200.00m"
+    },
+    {
+     "no": 8,
+     "name": "Pedri",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 150000000,
+     "valueText": "€150.00m"
+    },
+    {
+     "no": 16,
+     "name": "Fermín López",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 100000000,
+     "valueText": "€100.00m"
+    },
+    {
+     "no": 5,
+     "name": "Pau Cubarsí",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 19,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 80000000,
+     "valueText": "€80.00m"
+    },
+    {
+     "no": 11,
+     "name": "Raphinha",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "巴西",
+     "natRaw": "Brazil, Italy",
+     "valueEur": 70000000,
+     "valueText": "€70.00m"
+    },
+    {
+     "no": 23,
+     "name": "Jules Koundé",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 27,
+     "nat": "法国",
+     "natRaw": "France, Benin",
+     "valueEur": 60000000,
+     "valueText": "€60.00m"
+    },
+    {
+     "no": 20,
+     "name": "Dani Olmo",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 60000000,
+     "valueText": "€60.00m"
+    },
+    {
+     "no": 3,
+     "name": "Alejandro Balde",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 7,
+     "name": "Ferran Torres",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 13,
+     "name": "Joan García",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    },
+    {
+     "no": 14,
+     "name": "Marcus Rashford",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 28,
+     "nat": "英格兰",
+     "natRaw": "England, St. Kitts & Nevis",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 24,
+     "name": "Eric García",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "马德里竞技",
+   "club": "Atlético de Madrid",
+   "clubId": 13,
+   "players": [
+    {
+     "no": 19,
+     "name": "Julián Alvarez",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 100000000,
+     "valueText": "€100.00m"
+    },
+    {
+     "no": 8,
+     "name": "Pablo Barrios",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 55000000,
+     "valueText": "€55.00m"
+    },
+    {
+     "no": 10,
+     "name": "Álex Baena",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 22,
+     "name": "Ademola Lookman",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 28,
+     "nat": "尼日利亚",
+     "natRaw": "Nigeria, England",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 20,
+     "name": "Giuliano Simeone",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 23,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 17,
+     "name": "Dávid Hancko",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "斯洛伐克",
+     "natRaw": "Slovakia",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": 18,
+     "name": "Marc Pubill",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": 3,
+     "name": "Matteo Ruggeri",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 23,
+     "nat": "意大利",
+     "natRaw": "Italy",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": 23,
+     "name": "Nico González",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 28,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 24,
+     "name": "Robin Le Normand",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain, France",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 14,
+     "name": "Marcos Llorente",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 31,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 4,
+     "name": "Rodrigo Mendoza",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "比利亚雷亚尔",
+   "club": "Villarreal CF",
+   "clubId": 1050,
+   "players": [
+    {
+     "no": 20,
+     "name": "Alberto Moleiro",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain, Cuba",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 18,
+     "name": "Pape Gueye",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, France",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 9,
+     "name": "Georges Mikautadze",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "格鲁吉亚",
+     "natRaw": "Georgia, France",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 12,
+     "name": "Renato Veiga",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal, Cape Verde",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 15,
+     "name": "Santiago Mouriño",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 24,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay, Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 2,
+     "name": "Logan Costa",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "佛得角",
+     "natRaw": "Cape Verde, France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 6,
+     "name": "Pau Navarro",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 1,
+     "name": "Luiz Júnior",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 25,
+     "nat": "巴西",
+     "natRaw": "Brazil, Portugal",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 4,
+     "name": "Rafa Marín",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 17,
+     "name": "Tajon Buchanan",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 27,
+     "nat": "加拿大",
+     "natRaw": "Canada, Jamaica",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 23,
+     "name": "Sergi Cardona",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 8,
+     "name": "Juan Foyth",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "皇家社会",
+   "club": "Real Sociedad",
+   "clubId": 681,
+   "players": [
+    {
+     "no": 10,
+     "name": "Mikel Oyarzabal",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 31,
+     "name": "Jon Martín",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 4,
+     "name": "Jon Gorrotxategi",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 14,
+     "name": "Takefusa Kubo",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 25,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 9,
+     "name": "Orri Óskarsson",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "冰岛",
+     "natRaw": "Iceland",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 7,
+     "name": "Ander Barrenetxea",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 17,
+     "name": "Sergio Gómez",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 2,
+     "name": "Jon Aramburu",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 23,
+     "nat": "委内瑞拉",
+     "natRaw": "Venezuela, Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 8,
+     "name": "Beñat Turrientes",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 24,
+     "name": "Luka Sucic",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "克罗地亚",
+     "natRaw": "Croatia",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 1,
+     "name": "Álex Remiro",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 31,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 21,
+     "name": "Arsen Zakharyan",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "俄罗斯",
+     "natRaw": "Russia",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "皇家贝蒂斯",
+   "club": "Real Betis Balompié",
+   "clubId": 150,
+   "players": [
+    {
+     "no": 10,
+     "name": "Abde Ezzalzouli",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 24,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Spain",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 7,
+     "name": "Antony",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 26,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 4,
+     "name": "Natan",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 6,
+     "name": "Sergi Altimira",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 19,
+     "name": "Cucho Hernández",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 27,
+     "nat": "哥伦比亚",
+     "natRaw": "Colombia, Spain",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 16,
+     "name": "Valentín Gómez",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 14,
+     "name": "Sofyan Amrabat",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 29,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Netherlands",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 18,
+     "name": "Nelson Deossa",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 26,
+     "nat": "哥伦比亚",
+     "natRaw": "Colombia",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 8,
+     "name": "Pablo Fornals",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 30,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 20,
+     "name": "Giovani Lo Celso",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 30,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 52,
+     "name": "Pablo García",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 20,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 1,
+     "name": "Álvaro Valles",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "毕尔巴鄂竞技",
+   "club": "Athletic Bilbao",
+   "clubId": 621,
+   "players": [
+    {
+     "no": 10,
+     "name": "Nico Williams",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain, Ghana",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 18,
+     "name": "Mikel Jauregizar",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 8,
+     "name": "Oihan Sancet",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 1,
+     "name": "Unai Simón",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 3,
+     "name": "Dani Vivian",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 24,
+     "name": "Beñat Prados",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 14,
+     "name": "Aymeric Laporte",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 32,
+     "nat": "西班牙",
+     "natRaw": "Spain, France",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 9,
+     "name": "Iñaki Williams",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 32,
+     "nat": "加纳",
+     "natRaw": "Ghana, Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 4,
+     "name": "Aitor Paredes",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 23,
+     "name": "Robert Navarro",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 12,
+     "name": "Jesús Areso",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 30,
+     "name": "Alejandro Rego",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "塞尔塔",
+   "club": "Celta de Vigo",
+   "clubId": 940,
+   "players": [
+    {
+     "no": 19,
+     "name": "Williot Swedberg",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 22,
+     "nat": "瑞典",
+     "natRaw": "Sweden",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 32,
+     "name": "Javi Rodríguez",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 3,
+     "name": "Óscar Mingueza",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 8,
+     "name": "Fer López",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 16000000,
+     "valueText": "€16.00m"
+    },
+    {
+     "no": 6,
+     "name": "Ilaix Moriba",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "几内亚",
+     "natRaw": "Guinea / Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 16,
+     "name": "Miguel Román",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 5,
+     "name": "Sergio Carreira",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 9,
+     "name": "Ferran Jutglà",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 13,
+     "name": "Ionuț Radu",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 29,
+     "nat": "罗马尼亚",
+     "natRaw": "Romania",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 23,
+     "name": "Hugo Álvarez",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 39,
+     "name": "Jones El-Abdellaoui",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 20,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco / Norway",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 17,
+     "name": "Javi Rueda",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "赫罗纳",
+   "club": "Girona FC",
+   "clubId": 12321,
+   "players": [
+    {
+     "no": 12,
+     "name": "Vitor Reis",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 14,
+     "name": "Claudio Echeverri",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 20,
+     "nat": "阿根廷",
+     "natRaw": "Argentina",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 15,
+     "name": "Viktor Tsygankov",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 28,
+     "nat": "乌克兰",
+     "natRaw": "Ukraine",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 19,
+     "name": "Vladyslav Vanat",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "乌克兰",
+     "natRaw": "Ukraine",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 4,
+     "name": "Arnau Martínez",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 18,
+     "name": "Azzedine Ounahi",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 26,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 21,
+     "name": "Bryan Gil",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 3,
+     "name": "Joel Roca",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 23,
+     "name": "Iván Martín",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 8,
+     "name": "Fran Beltrán",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 2,
+     "name": "Hugo Rincón",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 22,
+     "name": "Marc ter Stegen",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 34,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "塞维利亚",
+   "club": "Sevilla FC",
+   "clubId": 368,
+   "players": [
+    {
+     "no": 18,
+     "name": "Lucien Agoumé",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, Cameroon",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 9,
+     "name": "Akor Adams",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "尼日利亚",
+     "natRaw": "Nigeria",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 4,
+     "name": "Kike Salas",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 14000000,
+     "valueText": "€14.00m"
+    },
+    {
+     "no": 2,
+     "name": "José Ángel Carmona",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 11,
+     "name": "Rubén Vargas",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 27,
+     "nat": "瑞士",
+     "natRaw": "Switzerland, Dominican Republic",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 36,
+     "name": "Oso",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain, Argentina",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 16,
+     "name": "Juanlu Sánchez",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 19,
+     "name": "Batista Mendy",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 26,
+     "nat": "法国",
+     "natRaw": "France, Guinea-Bissau",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 20,
+     "name": "Djibril Sow",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 29,
+     "nat": "瑞士",
+     "natRaw": "Switzerland, Senegal",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 32,
+     "name": "Andrés Castrín",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 12,
+     "name": "Gabriel Suazo",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 28,
+     "nat": "智利",
+     "natRaw": "Chile",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 7,
+     "name": "Isaac Romero",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "瓦伦西亚",
+   "club": "Valencia CF",
+   "clubId": 1049,
+   "players": [
+    {
+     "no": 8,
+     "name": "Javi Guerra",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 9,
+     "name": "Hugo Duro",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 25,
+     "name": "Julen Agirrezabala",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 5,
+     "name": "César Tárrega",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 16,
+     "name": "Diego López",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 18,
+     "name": "Pepelu",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 17,
+     "name": "Largie Ramazani",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "比利时",
+     "natRaw": "Belgium, Burundi",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 15,
+     "name": "Lucas Beltrán",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 23,
+     "name": "Filip Ugrinic",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 10,
+     "name": "André Almeida",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 26,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 3,
+     "name": "José Copete",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 14,
+     "name": "José Gayà",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 31,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "西班牙人",
+   "club": "RCD Espanyol Barcelona",
+   "clubId": 714,
+   "players": [
+    {
+     "no": 22,
+     "name": "Carlos Romero",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 23,
+     "name": "Omar El Hilali",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 22,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 4,
+     "name": "Urko González de Zárate",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 24,
+     "name": "Tyrhys Dolan",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "英格兰",
+     "natRaw": "England",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 9,
+     "name": "Roberto Fernández",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 7,
+     "name": "Javi Puado",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 16,
+     "name": "Cyril Ngonge",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 26,
+     "nat": "比利时",
+     "natRaw": "Belgium, DR Congo",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 10,
+     "name": "Pol Lozano",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 8,
+     "name": "Edu Expósito",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 38,
+     "name": "Clemens Riedel",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 14,
+     "name": "Ramón Terrats",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 17,
+     "name": "Jofre Carreras",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "埃尔切",
+   "club": "Elche CF",
+   "clubId": 1531,
+   "players": [
+    {
+     "no": 22,
+     "name": "David Affengruber",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 39,
+     "name": "Héctor Fort",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 19,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 20,
+     "name": "Álvaro Rodríguez",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay, Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 11,
+     "name": "Germán Valera",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain, Lithuania",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 14,
+     "name": "Aleix Febas",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 30,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 42,
+     "name": "Buba Sangaré",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 18,
+     "nat": "西班牙",
+     "natRaw": "Spain, Mali",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": 13,
+     "name": "Iñaki Peña",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 16,
+     "name": "Martim Neto",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 10,
+     "name": "Rafa Mir",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 23,
+     "name": "Víctor Chust",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 8,
+     "name": "Marc Aguado",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 26,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 9,
+     "name": "André Silva",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 30,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "莱万特",
+   "club": "Levante UD",
+   "clubId": 3368,
+   "players": [
+    {
+     "no": 19,
+     "name": "Carlos Espí",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 20,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 24,
+     "name": "Carlos Álvarez",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 21,
+     "name": "Karl Etta Eyong",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 22,
+     "nat": "喀麦隆",
+     "natRaw": "Cameroon",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 9,
+     "name": "Iván Romero",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 2,
+     "name": "Matías Moreno",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "阿根廷",
+     "natRaw": "Argentina",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 23,
+     "name": "Manu Sánchez",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 3,
+     "name": "Alan Matturro",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay, Italy",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 4,
+     "name": "Adrián Dela",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 14,
+     "name": "Ugo Raghouber",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 22,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 10,
+     "name": "Pablo Martínez",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 8,
+     "name": "Jon Ander Olasagasti",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 22,
+     "name": "Jeremy Toljan",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 31,
+     "nat": "德国",
+     "natRaw": "Germany, United States",
+     "valueEur": 2000000,
+     "valueText": "€2.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "巴列卡诺",
+   "club": "Rayo Vallecano",
+   "clubId": 367,
+   "players": [
+    {
+     "no": 2,
+     "name": "Andrei Rațiu",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 28,
+     "nat": "罗马尼亚",
+     "natRaw": "Romania, Spain",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 12,
+     "name": "Ilias Akhomach",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 22,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 19,
+     "name": "Jorge de Frutos",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 3,
+     "name": "Pep Chavarría",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 32,
+     "name": "Nobel Mendy",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, Guinea-Bissau",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 13,
+     "name": "Augusto Batalla",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 30,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 9,
+     "name": "Alemão",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 28,
+     "nat": "巴西",
+     "natRaw": "Brazil, Poland",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 16,
+     "name": "Abdul Mumin",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "加纳",
+     "natRaw": "Ghana, Nigeria",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 4,
+     "name": "Pedro Díaz",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 10,
+     "name": "Sergio Camello",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 7,
+     "name": "Isi Palazón",
+     "pos": "影锋",
+     "posRaw": "Second Striker",
+     "age": 31,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2800000,
+     "valueText": "€2.80m"
+    },
+    {
+     "no": 17,
+     "name": "Unai López",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 30,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "奥萨苏纳",
+   "club": "CA Osasuna",
+   "clubId": 331,
+   "players": [
+    {
+     "no": 21,
+     "name": "Víctor Muñoz",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 22,
+     "name": "Enzo Boyomo",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "喀麦隆",
+     "natRaw": "Cameroon, France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 10,
+     "name": "Aimar Oroz",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 7,
+     "name": "Jon Moncayola",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 5,
+     "name": "Jorge Herrando",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 23,
+     "name": "Abel Bretones",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 15,
+     "name": "Raúl Moro",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 19,
+     "name": "Valentin Rosier",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 29,
+     "nat": "法国",
+     "natRaw": "France, Guadeloupe",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 9,
+     "name": "Raúl García",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 1,
+     "name": "Sergio Herrera",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 33,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2800000,
+     "valueText": "€2.80m"
+    },
+    {
+     "no": 17,
+     "name": "Ante Budimir",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 34,
+     "nat": "克罗地亚",
+     "natRaw": "Croatia",
+     "valueEur": 2800000,
+     "valueText": "€2.80m"
+    },
+    {
+     "no": 24,
+     "name": "Alejandro Catena",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 31,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2600000,
+     "valueText": "€2.60m"
+    }
+   ]
+  },
+  {
+   "clubZh": "赫塔费",
+   "club": "Getafe CF",
+   "clubId": 3709,
+   "players": [
+    {
+     "no": 6,
+     "name": "Mario Martín",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 10,
+     "name": "Martín Satriano",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay, Italy",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 8,
+     "name": "Mauro Arambarri",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 30,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay, Spain",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 9,
+     "name": "Borja Mayoral",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 21,
+     "name": "Juan Iglesias",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 3,
+     "name": "Abdel Abqar",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 5,
+     "name": "Luis Milla",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 31,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 20,
+     "name": "Veljko Birmancevic",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 28,
+     "nat": "塞尔维亚",
+     "natRaw": "Serbia",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 23,
+     "name": "Adrián Liso",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 13,
+     "name": "David Soria",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 33,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2800000,
+     "valueText": "€2.80m"
+    },
+    {
+     "no": 24,
+     "name": "Zaid Romero",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Syria",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 11,
+     "name": "Abu Kamara",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 22,
+     "nat": "英格兰",
+     "natRaw": "England, Sierra Leone",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "马略卡",
+   "club": "RCD Mallorca",
+   "clubId": 237,
+   "players": [
+    {
+     "no": 12,
+     "name": "Samú Costa",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 17,
+     "name": "Jan Virgili",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 19,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 1,
+     "name": "Leo Román",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 20,
+     "name": "Pablo Torre",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 7,
+     "name": "Vedat Muriqi",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 32,
+     "nat": "科索沃",
+     "natRaw": "Kosovo, Albania",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": 18,
+     "name": "Mateo Joseph",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 22,
+     "nat": "西班牙",
+     "natRaw": "Spain, England",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 4,
+     "name": "Marash Kumbulla",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "阿尔巴尼亚",
+     "natRaw": "Albania, Italy",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 24,
+     "name": "Martin Valjent",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 30,
+     "nat": "斯洛伐克",
+     "natRaw": "Slovakia",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 23,
+     "name": "Pablo Maffeo",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 28,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 10,
+     "name": "Sergi Darder",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 32,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 15,
+     "name": "Zito Luvumbo",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "安哥拉",
+     "natRaw": "Angola",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 8,
+     "name": "Manu Morlanes",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2400000,
+     "valueText": "€2.40m"
+    }
+   ]
+  },
+  {
+   "clubZh": "阿拉维斯",
+   "club": "Deportivo Alavés",
+   "clubId": 1108,
+   "players": [
+    {
+     "no": 8,
+     "name": "Antonio Blanco",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 11,
+     "name": "Toni Martínez",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 1,
+     "name": "Antonio Sivera",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 5,
+     "name": "Jon Pacheco",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 15,
+     "name": "Lucas Boyé",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 30,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 3,
+     "name": "Youssef Enríquez",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 20,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 24,
+     "name": "Victor Parada",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 19,
+     "name": "Pablo Ibáñez",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 14,
+     "name": "Nahuel Tenaglia",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 30,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 10,
+     "name": "Carles Aleñá",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 7,
+     "name": "Ángel Pérez",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 6,
+     "name": "Ander Guevara",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "皇家奥维耶多",
+   "club": "Real Oviedo",
+   "clubId": 2497,
+   "players": [
+    {
+     "no": 16,
+     "name": "David Carmo",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "安哥拉",
+     "natRaw": "Angola, Portugal",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 25,
+     "name": "Javi López",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 15,
+     "name": "Thiago Fernández",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 22,
+     "nat": "阿根廷",
+     "natRaw": "Argentina",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": 7,
+     "name": "Ilyas Chaira",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Spain",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 9,
+     "name": "Federico Viñas",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 28,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 10,
+     "name": "Haissem Hassan",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "埃及",
+     "natRaw": "Egypt, France",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 17,
+     "name": "Thiago Borbas",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 13,
+     "name": "Aarón Escandell",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 30,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 23,
+     "name": "Nicolás Fonseca",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 27,
+     "nat": "乌拉圭",
+     "natRaw": "Uruguay, Italy",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 11,
+     "name": "Santiago Colombatto",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 29,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 5,
+     "name": "Alberto Reina",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 2000000,
+     "valueText": "€2.00m"
+    },
+    {
+     "no": 1,
+     "name": "Horațiu Moldovan",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 28,
+     "nat": "罗马尼亚",
+     "natRaw": "Romania",
+     "valueEur": 1800000,
+     "valueText": "€1.80m"
+    }
+   ]
+  }
+ ]
+}

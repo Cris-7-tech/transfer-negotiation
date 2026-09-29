@@ -1,0 +1,2510 @@
+{
+ "league": "法甲",
+ "leagueZh": "法国足球甲级联赛",
+ "season": "2025/26",
+ "valueAsOf": "2026-06-01",
+ "clubs": [
+  {
+   "clubZh": "巴黎圣日耳曼",
+   "club": "Paris Saint-Germain",
+   "clubId": 583,
+   "players": [
+    {
+     "no": null,
+     "name": "Vitinha",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 26,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 140000000,
+     "valueText": "€140.00m"
+    },
+    {
+     "no": null,
+     "name": "João Neves",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 140000000,
+     "valueText": "€140.00m"
+    },
+    {
+     "no": null,
+     "name": "Khvicha Kvaratskhelia",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "格鲁吉亚",
+     "natRaw": "Georgia",
+     "valueEur": 140000000,
+     "valueText": "€140.00m"
+    },
+    {
+     "no": null,
+     "name": "Désiré Doué",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Cote d'Ivoire",
+     "valueEur": 120000000,
+     "valueText": "€120.00m"
+    },
+    {
+     "no": null,
+     "name": "Ousmane Dembélé",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 100000000,
+     "valueText": "€100.00m"
+    },
+    {
+     "no": null,
+     "name": "Willian Pacho",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "厄瓜多尔",
+     "natRaw": "Ecuador",
+     "valueEur": 80000000,
+     "valueText": "€80.00m"
+    },
+    {
+     "no": null,
+     "name": "Nuno Mendes",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 80000000,
+     "valueText": "€80.00m"
+    },
+    {
+     "no": null,
+     "name": "Achraf Hakimi",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 27,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Spain",
+     "valueEur": 80000000,
+     "valueText": "€80.00m"
+    },
+    {
+     "no": null,
+     "name": "Warren Zaïre-Emery",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 20,
+     "nat": "法国",
+     "natRaw": "France, Martinique",
+     "valueEur": 80000000,
+     "valueText": "€80.00m"
+    },
+    {
+     "no": null,
+     "name": "Bradley Barcola",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, Togo",
+     "valueEur": 70000000,
+     "valueText": "€70.00m"
+    },
+    {
+     "no": null,
+     "name": "Ilya Zabarnyi",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "乌克兰",
+     "natRaw": "Ukraine",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Senny Mayulu",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 20,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "朗斯",
+   "club": "RC Lens",
+   "clubId": 826,
+   "players": [
+    {
+     "no": null,
+     "name": "Mamadou Sangaré",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "马里",
+     "natRaw": "Mali",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Robin Risser",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": null,
+     "name": "Samson Baidoo",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Malang Sarr",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, France",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Ismaëlo Ganiou",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Burkina Faso",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Andy Diouf",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, Senegal",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Odsonne Édouard",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France, Haiti",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": null,
+     "name": "Allan Saint-Maximin",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 29,
+     "nat": "法国",
+     "natRaw": "France, Guadeloupe",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Saud Abdulhamid",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "沙特阿拉伯",
+     "natRaw": "Saudi Arabia",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": null,
+     "name": "Matthieu Udol",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 30,
+     "nat": "法国",
+     "natRaw": "France, Guadeloupe",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Andrija Bulatovic",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 19,
+     "nat": "黑山",
+     "natRaw": "Montenegro",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Rayan Fofana",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 20,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "里尔",
+   "club": "LOSC Lille",
+   "clubId": 1082,
+   "players": [
+    {
+     "no": null,
+     "name": "Ayyoub Bouaddi",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 18,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": null,
+     "name": "Matias Fernandez-Pardo",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "比利时",
+     "natRaw": "Belgium, Spain",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": null,
+     "name": "Nathan Ngoy",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "比利时",
+     "natRaw": "Belgium, DR Congo",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Hákon Arnar Haraldsson",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "冰岛",
+     "natRaw": "Iceland",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Hamza Igamane",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Alexsandro",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Ngal'ayel Mukau",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 21,
+     "nat": "刚果民主共和国",
+     "natRaw": "DR Congo, Belgium",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Berke Özer",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 26,
+     "nat": "土耳其",
+     "natRaw": "Türkiye",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Tiago Santos",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 23,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Félix Correia",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal, Sao Tome and Principe",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Edon Zhegrova",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 27,
+     "nat": "科索沃",
+     "natRaw": "Kosovo, Albania",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Osame Sahraoui",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Norway",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "里昂",
+   "club": "Olympique Lyon",
+   "clubId": 1041,
+   "players": [
+    {
+     "no": null,
+     "name": "Endrick",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 19,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Tyler Morton",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 23,
+     "nat": "英格兰",
+     "natRaw": "England",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": null,
+     "name": "Malick Fofana",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "比利时",
+     "natRaw": "Belgium, Guinea",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": null,
+     "name": "Georges Mikautadze",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "格鲁吉亚",
+     "natRaw": "Georgia, France",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": null,
+     "name": "Pavel Sulc",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 25,
+     "nat": "捷克",
+     "natRaw": "Czech Republic",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Afonso Moreira",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Moussa Niakhaté",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 30,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Khalis Merah",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 19,
+     "nat": "法国",
+     "natRaw": "France, Algeria",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Noah Nartey",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 20,
+     "nat": "丹麦",
+     "natRaw": "Denmark, Ghana",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Saël Kumbedi",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": null,
+     "name": "Abner",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 26,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Ainsley Maitland-Niles",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 28,
+     "nat": "英格兰",
+     "natRaw": "England, Jamaica",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "马赛",
+   "club": "Olympique Marseille",
+   "clubId": 244,
+   "players": [
+    {
+     "no": null,
+     "name": "Mason Greenwood",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "英格兰",
+     "natRaw": "England, Jamaica",
+     "valueEur": 55000000,
+     "valueText": "€55.00m"
+    },
+    {
+     "no": null,
+     "name": "Ethan Nwaneri",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 19,
+     "nat": "英格兰",
+     "natRaw": "England, Nigeria",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": null,
+     "name": "Igor Paixão",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 26,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": null,
+     "name": "Jonathan Rowe",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 23,
+     "nat": "英格兰",
+     "natRaw": "England, Jamaica",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": null,
+     "name": "Amine Gouiri",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria, France",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": null,
+     "name": "Quinten Timber",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 25,
+     "nat": "荷兰",
+     "natRaw": "Netherlands, Curacao",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Timothy Weah",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "美国",
+     "natRaw": "United States, France",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Arthur Vermeeren",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 21,
+     "nat": "比利时",
+     "natRaw": "Belgium",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Leonardo Balerdi",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Facundo Medina",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "阿根廷",
+     "natRaw": "Argentina",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Adrien Rabiot",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 31,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Matt O'Riley",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 25,
+     "nat": "丹麦",
+     "natRaw": "Denmark, England",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "雷恩",
+   "club": "Stade Rennais FC",
+   "clubId": 273,
+   "players": [
+    {
+     "no": 97,
+     "name": "Jérémy Jacquet",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "法国",
+     "natRaw": "France, Guadeloupe",
+     "valueEur": 55000000,
+     "valueText": "€55.00m"
+    },
+    {
+     "no": 9,
+     "name": "Estéban Lepaul",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": null,
+     "name": "Kader Meïté",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 18,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 26,
+     "name": "Quentin Merlin",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 7,
+     "name": "Breel Embolo",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "瑞士",
+     "natRaw": "Switzerland, Cameroon",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 3,
+     "name": "Lilian Brassier",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "法国",
+     "natRaw": "France, Togo",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 24,
+     "name": "Anthony Rouault",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 48,
+     "name": "Abdelhamid Ait Boudlal",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": null,
+     "name": "Jordan James",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "威尔士",
+     "natRaw": "Wales, England",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 45,
+     "name": "Mahdi Camara",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France, The Gambia",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": null,
+     "name": "Fabian Rieder",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 24,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 17,
+     "name": "Sebastian Szymański",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 27,
+     "nat": "波兰",
+     "natRaw": "Poland",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "摩纳哥",
+   "club": "AS Monaco",
+   "clubId": 162,
+   "players": [
+    {
+     "no": null,
+     "name": "Maghnes Akliouche",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, Algeria",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": null,
+     "name": "Lamine Camara",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 22,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Folarin Balogun",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "美国",
+     "natRaw": "United States, England",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Denis Zakaria",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 29,
+     "nat": "瑞士",
+     "natRaw": "Switzerland, DR Congo",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Wilfried Singo",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 25,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire",
+     "valueEur": 23000000,
+     "valueText": "€23.00m"
+    },
+    {
+     "no": null,
+     "name": "Simon Adingra",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 24,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": null,
+     "name": "Eliesse Ben Seghir",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Vanderson",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 25,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Aladji Bamba",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 19,
+     "nat": "法国",
+     "natRaw": "France, Guinea",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Aleksandr Golovin",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 30,
+     "nat": "俄罗斯",
+     "natRaw": "Russia",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Christian Mawissa",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Jordan Teze",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "荷兰",
+     "natRaw": "Netherlands, DR Congo",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "斯特拉斯堡",
+   "club": "RC Strasbourg Alsace",
+   "clubId": 667,
+   "players": [
+    {
+     "no": null,
+     "name": "Valentín Barco",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "阿根廷",
+     "natRaw": "Argentina",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Joaquín Panichelli",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "阿根廷",
+     "natRaw": "Argentina",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": null,
+     "name": "Dilane Bakwa",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": null,
+     "name": "Mike Penders",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 20,
+     "nat": "比利时",
+     "natRaw": "Belgium",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Diego Moreira",
+     "pos": "左前卫",
+     "posRaw": "Left Midfield",
+     "age": 21,
+     "nat": "比利时",
+     "natRaw": "Belgium, Portugal",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Julio Enciso",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 22,
+     "nat": "巴拉圭",
+     "natRaw": "Paraguay",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Emmanuel Emegha",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "荷兰",
+     "natRaw": "Netherlands, Nigeria",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Mamadou Sarr",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, France",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": null,
+     "name": "Samir El Mourabet",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 20,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": null,
+     "name": "Martial Godo",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 23,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, England",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": null,
+     "name": "Ismaël Doukouré",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "法国",
+     "natRaw": "France, Cote d'Ivoire",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Guéla Doué",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 23,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "图卢兹",
+   "club": "FC Toulouse",
+   "clubId": 415,
+   "players": [
+    {
+     "no": null,
+     "name": "Jaydee Canvot",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 19,
+     "nat": "法国",
+     "natRaw": "France, Senegal",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": null,
+     "name": "Charlie Cresswell",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "英格兰",
+     "natRaw": "England",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Guillaume Restes",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Cote d'Ivoire",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Dayann Méthalie",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 20,
+     "nat": "法国",
+     "natRaw": "France, Martinique",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Yann Gboho",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Alexis Vossah",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 18,
+     "nat": "法国",
+     "natRaw": "France, Togo",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Pape Demba Diop",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 22,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": null,
+     "name": "Cristian Cásseres Jr.",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 26,
+     "nat": "委内瑞拉",
+     "natRaw": "Venezuela",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": null,
+     "name": "Emersonn",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Mark McKenzie",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "美国",
+     "natRaw": "United States, Jamaica",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Santiago Hidalgo",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Rasmus Nicolaisen",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "丹麦",
+     "natRaw": "Denmark",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "洛里昂",
+   "club": "FC Lorient",
+   "clubId": 1158,
+   "players": [
+    {
+     "no": null,
+     "name": "Arthur Avom",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "喀麦隆",
+     "natRaw": "Cameroon",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Arsène Kouassi",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 22,
+     "nat": "布基纳法索",
+     "natRaw": "Burkina Faso, Cote d'Ivoire",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Pablo Pagis",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Bamba Dieng",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Montassar Talbi",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "突尼斯",
+     "natRaw": "Tunisia, France",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Bamo Meïté",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Jean-Victor Makengo",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Darlin Yongwa",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 25,
+     "nat": "喀麦隆",
+     "natRaw": "Cameroon",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Théo Le Bris",
+     "pos": "右前卫",
+     "posRaw": "Right Midfield",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Abdoulaye Faye",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": null,
+     "name": "Sambou Soumano",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": null,
+     "name": "Noah Cadiou",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "瓜德罗普",
+     "natRaw": "Guadeloupe, France",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "巴黎FC",
+   "club": "Paris FC",
+   "clubId": 10004,
+   "players": [
+    {
+     "no": null,
+     "name": "Rudy Matondo",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 18,
+     "nat": "法国",
+     "natRaw": "France, Congo",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Diego Coppola",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "意大利",
+     "natRaw": "Italy, Netherlands",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Marshall Munetsi",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 30,
+     "nat": "津巴布韦",
+     "natRaw": "Zimbabwe",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Ilan Kebbal",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 27,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria, France",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": null,
+     "name": "Otávio",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Nhoa Sangui",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 20,
+     "nat": "法国",
+     "natRaw": "France, Congo",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Moustapha Mbow",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": null,
+     "name": "Moses Simon",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 30,
+     "nat": "尼日利亚",
+     "natRaw": "Nigeria",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Luca Koleosho",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 21,
+     "nat": "意大利",
+     "natRaw": "Italy, United States",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Obed Nkambadio",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Maxime Lopez",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France, Algeria",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Willem Geubbels",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, Netherlands",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "布雷斯特",
+   "club": "Stade Brestois 29",
+   "clubId": 3911,
+   "players": [
+    {
+     "no": null,
+     "name": "Kamory Doumbia",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "马里",
+     "natRaw": "Mali",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": null,
+     "name": "Joris Chotard",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Romain Del Castillo",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 30,
+     "nat": "法国",
+     "natRaw": "France, Spain",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Junior Diaz",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Soumaïla Coulibaly",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "法国",
+     "natRaw": "France, Mali",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Bradley Locko",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, Congo",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Hugo Magnetti",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Junior Dina Ebimbe",
+     "pos": "右前卫",
+     "posRaw": "Right Midfield",
+     "age": 25,
+     "nat": "喀麦隆",
+     "natRaw": "Cameroon, France",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Daouda Guindo",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 23,
+     "nat": "马里",
+     "natRaw": "Mali",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": null,
+     "name": "Pierre Lees-Melou",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 33,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": null,
+     "name": "Grégoire Coudert",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 27,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Brendan Chardonnet",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 31,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "昂热",
+   "club": "Angers SCO",
+   "clubId": 1420,
+   "players": [
+    {
+     "no": null,
+     "name": "Estéban Lepaul",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": null,
+     "name": "Sidiki Chérif",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 19,
+     "nat": "几内亚",
+     "natRaw": "Guinea",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Prosper Peter",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 18,
+     "nat": "法国",
+     "natRaw": "France, Nigeria",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Jacques Ekomié",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 22,
+     "nat": "加蓬",
+     "natRaw": "Gabon, France",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": null,
+     "name": "Ousmane Camara",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "马里",
+     "natRaw": "Mali, France",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Yassin Belkhdim",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Hervé Koffi",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 29,
+     "nat": "布基纳法索",
+     "natRaw": "Burkina Faso, Cote d'Ivoire",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Himad Abdelli",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 26,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria, France",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Lilian Raolisoa",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "法国",
+     "natRaw": "France, Madagascar",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Louis Mouton",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Amine Sbaï",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Emmanuel Biumla",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Cameroon",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "勒阿弗尔",
+   "club": "Le Havre AC",
+   "clubId": 738,
+   "players": [
+    {
+     "no": null,
+     "name": "Arouna Sangante",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, Guinea-Bissau",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Rassoul Ndiaye",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, France",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Issa Soumaré",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, Mauritania",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Lucas Gourna-Douath",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 22,
+     "nat": "法国",
+     "natRaw": "France, Central African Republic",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Ayumu Seko",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Simon Ebonog",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Cameroon",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": null,
+     "name": "Stephan Zagadou",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 17,
+     "nat": "法国",
+     "natRaw": "France, Cote d'Ivoire",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Yassine Kechta",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Gautier Lloris",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 30,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": null,
+     "name": "Kenny Quetant",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 19,
+     "nat": "海地",
+     "natRaw": "Haiti, France",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": null,
+     "name": "Étienne Youté Kinkoué",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, Cameroon",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": null,
+     "name": "Yanis Zouaoui",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France, Algeria",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "欧塞尔",
+   "club": "AJ Auxerre",
+   "clubId": 290,
+   "players": [
+    {
+     "no": null,
+     "name": "Rudy Matondo",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 18,
+     "nat": "法国",
+     "natRaw": "France, Congo",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Kévin Danois",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 22,
+     "nat": "法国",
+     "natRaw": "France, Guadeloupe",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Lassine Sinayoko",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "马里",
+     "natRaw": "Mali, France",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Clément Akpa",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": null,
+     "name": "Ibrahim Osman",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "加纳",
+     "natRaw": "Ghana",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Sinaly Diomandé",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Danny Namaso",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 25,
+     "nat": "喀麦隆",
+     "natRaw": "Cameroon, England",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Bryan Okoh",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "瑞士",
+     "natRaw": "Switzerland, United States",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Gideon Mensah",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 27,
+     "nat": "加纳",
+     "natRaw": "Ghana",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Elisha Owusu",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 28,
+     "nat": "加纳",
+     "natRaw": "Ghana, France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Romain Faivre",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 27,
+     "nat": "法国",
+     "natRaw": "France, Algeria",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Sékou Mara",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, Senegal",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "尼斯",
+   "club": "OGC Nice",
+   "clubId": 417,
+   "players": [
+    {
+     "no": null,
+     "name": "Elye Wahi",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": null,
+     "name": "Sofiane Diop",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 26,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Mohamed-Ali Cho",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 22,
+     "nat": "法国",
+     "natRaw": "France, England",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": null,
+     "name": "Hicham Boudaoui",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 26,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": null,
+     "name": "Juma Bah",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "塞拉利昂",
+     "natRaw": "Sierra Leone",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Antoine Mendy",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, France",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Kojo Peprah Oppong",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "加纳",
+     "natRaw": "Ghana",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Melvin Bard",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 25,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Badredine Bouanani",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 21,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria, France",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Pablo Rosario",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 29,
+     "nat": "多米尼加共和国",
+     "natRaw": "Dominican Republic, Netherlands",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Jérémie Boga",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 29,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire, France",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Terem Moffi",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 27,
+     "nat": "尼日利亚",
+     "natRaw": "Nigeria",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "南特",
+   "club": "FC Nantes",
+   "clubId": 995,
+   "players": [
+    {
+     "no": null,
+     "name": "Tylel Tati",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 18,
+     "nat": "法国",
+     "natRaw": "France, Senegal",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": null,
+     "name": "Matthis Abline",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": null,
+     "name": "Louis Leroux",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 20,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Johann Lepenant",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Herba Guirassy",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 19,
+     "nat": "法国",
+     "natRaw": "France, Guinea",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Junior Mwanga",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": null,
+     "name": "Dehmaine Tabibou",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Comoros",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Mostafa Mohamed",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 28,
+     "nat": "埃及",
+     "natRaw": "Egypt",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": null,
+     "name": "Mayckel Lahdo",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 23,
+     "nat": "瑞典",
+     "natRaw": "Sweden",
+     "valueEur": 2700000,
+     "valueText": "€2.70m"
+    },
+    {
+     "no": null,
+     "name": "Ali Youssif",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "利比亚",
+     "natRaw": "Libya",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": null,
+     "name": "Nicolas Cozza",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "法国",
+     "natRaw": "France, Italy",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": null,
+     "name": "Abakar Sylla",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "梅斯",
+   "club": "FC Metz",
+   "clubId": 347,
+   "players": [
+    {
+     "no": null,
+     "name": "Brian Madjo",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 17,
+     "nat": "英格兰",
+     "natRaw": "England, Luxembourg",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": null,
+     "name": "Believe Munongo",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 16,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": null,
+     "name": "Idrissa Gueye",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 19,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": null,
+     "name": "Sadibou Sané",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": null,
+     "name": "Alpha Touré",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 20,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Gauthier Hein",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 29,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": null,
+     "name": "Nathan Mbala",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 18,
+     "nat": "刚果民主共和国",
+     "natRaw": "DR Congo, France",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": null,
+     "name": "Boubacar Traoré",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 24,
+     "nat": "马里",
+     "natRaw": "Mali",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Habib Diallo",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 31,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": null,
+     "name": "Lucas Michal",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Martinique",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": null,
+     "name": "Terry Yegbe",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "加纳",
+     "natRaw": "Ghana",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": null,
+     "name": "Cheikh Sabaly",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 27,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    }
+   ]
+  }
+ ]
+}

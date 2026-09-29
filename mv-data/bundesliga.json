@@ -1,0 +1,2510 @@
+{
+ "league": "德甲",
+ "leagueZh": "德国足球甲级联赛",
+ "season": "2025/26",
+ "valueAsOf": "2026-05-27",
+ "clubs": [
+  {
+   "clubZh": "拜仁慕尼黑",
+   "club": "Bayern Munich",
+   "clubId": 27,
+   "players": [
+    {
+     "no": null,
+     "name": "Michael Olise",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, England",
+     "valueEur": 150000000,
+     "valueText": "€150.00m"
+    },
+    {
+     "no": null,
+     "name": "Jamal Musiala",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "德国",
+     "natRaw": "Germany, England",
+     "valueEur": 100000000,
+     "valueText": "€100.00m"
+    },
+    {
+     "no": null,
+     "name": "Aleksandar Pavlovic",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 22,
+     "nat": "德国",
+     "natRaw": "Germany, Serbia",
+     "valueEur": 90000000,
+     "valueText": "€90.00m"
+    },
+    {
+     "no": null,
+     "name": "Dayot Upamecano",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "法国",
+     "natRaw": "France, Guinea-Bissau",
+     "valueEur": 70000000,
+     "valueText": "€70.00m"
+    },
+    {
+     "no": null,
+     "name": "Luis Díaz",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 29,
+     "nat": "哥伦比亚",
+     "natRaw": "Colombia",
+     "valueEur": 70000000,
+     "valueText": "€70.00m"
+    },
+    {
+     "no": null,
+     "name": "Lennart Karl",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 18,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 60000000,
+     "valueText": "€60.00m"
+    },
+    {
+     "no": null,
+     "name": "Harry Kane",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 32,
+     "nat": "英格兰",
+     "natRaw": "England, Ireland",
+     "valueEur": 60000000,
+     "valueText": "€60.00m"
+    },
+    {
+     "no": null,
+     "name": "Alphonso Davies",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 25,
+     "nat": "加拿大",
+     "natRaw": "Canada, Liberia",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Josip Stanisic",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "克罗地亚",
+     "natRaw": "Croatia, Germany",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Tom Bischof",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Nicolas Jackson",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "塞内加尔",
+     "natRaw": "Senegal, The Gambia",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": null,
+     "name": "Joshua Kimmich",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 31,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "多特蒙德",
+   "club": "Borussia Dortmund",
+   "clubId": 16,
+   "players": [
+    {
+     "no": 4,
+     "name": "Nico Schlotterbeck",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 55000000,
+     "valueText": "€55.00m"
+    },
+    {
+     "no": 8,
+     "name": "Felix Nmecha",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany, England",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 1,
+     "name": "Gregor Kobel",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 28,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 7,
+     "name": "Jobe Bellingham",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 20,
+     "nat": "英格兰",
+     "natRaw": "England, Ireland",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 27,
+     "name": "Karim Adeyemi",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany, Nigeria",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 14,
+     "name": "Maximilian Beier",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 9,
+     "name": "Serhou Guirassy",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 30,
+     "nat": "几内亚",
+     "natRaw": "Guinea, France",
+     "valueEur": 32000000,
+     "valueText": "€32.00m"
+    },
+    {
+     "no": 26,
+     "name": "Julian Ryerson",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 28,
+     "nat": "挪威",
+     "natRaw": "Norway, United States",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 24,
+     "name": "Daniel Svensson",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "瑞典",
+     "natRaw": "Sweden",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 21,
+     "name": "Fábio Silva",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 17,
+     "name": "Carney Chukwuemeka",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 22,
+     "nat": "奥地利",
+     "natRaw": "Austria, England",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 3,
+     "name": "Waldemar Anton",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "RB莱比锡",
+   "club": "RB Leipzig",
+   "clubId": 23826,
+   "players": [
+    {
+     "no": 49,
+     "name": "Yan Diomande",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 19,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire",
+     "valueEur": 90000000,
+     "valueText": "€90.00m"
+    },
+    {
+     "no": 23,
+     "name": "Castello Lukeba",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "法国",
+     "natRaw": "France, Angola",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 14,
+     "name": "Christoph Baumgartner",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 26,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 7,
+     "name": "Antonio Nusa",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "挪威",
+     "natRaw": "Norway, Nigeria",
+     "valueEur": 32000000,
+     "valueText": "€32.00m"
+    },
+    {
+     "no": 40,
+     "name": "Rômulo",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 20,
+     "name": "Assan Ouédraogo",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 20,
+     "nat": "德国",
+     "natRaw": "Germany, Burkina Faso",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": 10,
+     "name": "Brajan Gruda",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 22,
+     "nat": "德国",
+     "natRaw": "Germany, Albania",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": 22,
+     "name": "David Raum",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 28,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 13,
+     "name": "Nicolas Seiwald",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 9,
+     "name": "Johan Bakayoko",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 23,
+     "nat": "比利时",
+     "natRaw": "Belgium, Cote d'Ivoire",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 5,
+     "name": "El Chadaille Bitshiabu",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 11,
+     "name": "Conrad Harder",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "丹麦",
+     "natRaw": "Denmark",
+     "valueEur": 17000000,
+     "valueText": "€17.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "斯图加特",
+   "club": "VfB Stuttgart",
+   "clubId": 79,
+   "players": [
+    {
+     "no": 6,
+     "name": "Angelo Stiller",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    },
+    {
+     "no": 18,
+     "name": "Jamie Leweling",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany, Ghana",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 29,
+     "name": "Finn Jeltsch",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 19,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": 11,
+     "name": "Bilal El Khannouss",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 22,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, Belgium",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": 3,
+     "name": "Ramon Hendriks",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "荷兰",
+     "natRaw": "Netherlands",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 9,
+     "name": "Ermedin Demirovic",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 28,
+     "nat": "波黑",
+     "natRaw": "Bosnia-Herzegovina",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 26,
+     "name": "Deniz Undav",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 30,
+     "name": "Chema Andrés",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 21,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 7,
+     "name": "Maximilian Mittelstädt",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 29,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 24,
+     "name": "Jeff Chabot",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "德国",
+     "natRaw": "Germany, France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 8,
+     "name": "Tiago Tomás",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 33,
+     "name": "Alexander Nübel",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 29,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "霍芬海姆",
+   "club": "TSG 1899 Hoffenheim",
+   "clubId": 533,
+   "players": [
+    {
+     "no": 29,
+     "name": "Bazoumana Touré",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 20,
+     "nat": "科特迪瓦",
+     "natRaw": "Cote d'Ivoire",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 11,
+     "name": "Fisnik Asllani",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "科索沃",
+     "natRaw": "Kosovo, Germany",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": 7,
+     "name": "Leon Avdullahu",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 22,
+     "nat": "科索沃",
+     "natRaw": "Kosovo, Switzerland",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 21,
+     "name": "Albian Hajdari",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "科索沃",
+     "natRaw": "Kosovo, Switzerland",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 18,
+     "name": "Wouter Burger",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "荷兰",
+     "natRaw": "Netherlands",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 19,
+     "name": "Tim Lemperle",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 17000000,
+     "valueText": "€17.00m"
+    },
+    {
+     "no": 5,
+     "name": "Ozan Kabak",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "土耳其",
+     "natRaw": "Türkiye, Germany",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 2,
+     "name": "Robin Hranac",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "捷克",
+     "natRaw": "Czech Republic",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 23,
+     "name": "Adam Hlozek",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "捷克",
+     "natRaw": "Czech Republic",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 22,
+     "name": "Alexander Prass",
+     "pos": "左前卫",
+     "posRaw": "Left Midfield",
+     "age": 25,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 33,
+     "name": "Max Moerstedt",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 20,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 28,
+     "name": "Koki Machida",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "勒沃库森",
+   "club": "Bayer 04 Leverkusen",
+   "clubId": 15,
+   "players": [
+    {
+     "no": 4,
+     "name": "Jarell Quansah",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 23,
+     "nat": "英格兰",
+     "natRaw": "England, Scotland",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    },
+    {
+     "no": 30,
+     "name": "Ibrahim Maza",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 20,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria, Germany",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    },
+    {
+     "no": 35,
+     "name": "Christian Kofane",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 19,
+     "nat": "喀麦隆",
+     "natRaw": "Cameroon",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 12,
+     "name": "Edmond Tapsoba",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "Burkina Faso",
+     "natRaw": "Burkina Faso",
+     "valueEur": 35000000,
+     "valueText": "€35.00m"
+    },
+    {
+     "no": 10,
+     "name": "Malik Tillman",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 24,
+     "nat": "美国",
+     "natRaw": "United States, Germany",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 25,
+     "name": "Exequiel Palacios",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "阿根廷",
+     "natRaw": "Argentina",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 19,
+     "name": "Ernest Poku",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 22,
+     "nat": "荷兰",
+     "natRaw": "Netherlands, Ghana",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 5,
+     "name": "Loïc Badé",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "法国",
+     "natRaw": "France, Cote d'Ivoire",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 20,
+     "name": "Alejandro Grimaldo",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 30,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 6,
+     "name": "Equi Fernández",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 23,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Paraguay",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 24,
+     "name": "Aleix García",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 29,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 17,
+     "name": "Eliesse Ben Seghir",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "摩洛哥",
+     "natRaw": "Morocco, France",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "弗赖堡",
+   "club": "SC Freiburg",
+   "clubId": 60,
+   "players": [
+    {
+     "no": 44,
+     "name": "Johan Manzambi",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 20,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 50000000,
+     "valueText": "€50.00m"
+    },
+    {
+     "no": 1,
+     "name": "Noah Atubolu",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany, Nigeria",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 14,
+     "name": "Yuito Suzuki",
+     "pos": "影锋",
+     "posRaw": "Second Striker",
+     "age": 24,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 24000000,
+     "valueText": "€24.00m"
+    },
+    {
+     "no": 31,
+     "name": "Igor Matanovic",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "克罗地亚",
+     "natRaw": "Croatia, Germany",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 43,
+     "name": "Bruno Ogbus",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "瑞士",
+     "natRaw": "Switzerland, Nigeria",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 29,
+     "name": "Philipp Treu",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 6,
+     "name": "Patrick Osterhage",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 26,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 3,
+     "name": "Philipp Lienhart",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 8,
+     "name": "Maximilian Eggestein",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 29,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 19,
+     "name": "Niklas Beste",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 27,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 22,
+     "name": "Cyriaque Irié",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 21,
+     "nat": "Burkina Faso",
+     "natRaw": "Burkina Faso, Cote d'Ivoire",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 7,
+     "name": "Derry Scherhant",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 23,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "法兰克福",
+   "club": "Eintracht Frankfurt",
+   "clubId": 24,
+   "players": [
+    {
+     "no": 42,
+     "name": "Can Uzun",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 20,
+     "nat": "土耳其",
+     "natRaw": "Türkiye, Germany",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    },
+    {
+     "no": 21,
+     "name": "Nathaniel Brown",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 23,
+     "nat": "德国",
+     "natRaw": "Germany, United States",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 9,
+     "name": "Jonathan Burkardt",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 30000000,
+     "valueText": "€30.00m"
+    },
+    {
+     "no": 16,
+     "name": "Hugo Larsson",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 22,
+     "nat": "瑞典",
+     "natRaw": "Sweden",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": 19,
+     "name": "Jean-Mattéo Bahoya",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Cameroon",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 25,
+     "name": "Arnaud Kalimuendo",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 34,
+     "name": "Nnamdi Collins",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "德国",
+     "natRaw": "Germany, Nigeria",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 3,
+     "name": "Arthur Theate",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "比利时",
+     "natRaw": "Belgium",
+     "valueEur": 17000000,
+     "valueText": "€17.00m"
+    },
+    {
+     "no": 20,
+     "name": "Ritsu Doan",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 28,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 17000000,
+     "valueText": "€17.00m"
+    },
+    {
+     "no": 6,
+     "name": "Oscar Højlund",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 21,
+     "nat": "丹麦",
+     "natRaw": "Denmark",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 8,
+     "name": "Farès Chaïbi",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria, France",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 7,
+     "name": "Ansgar Knauff",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany, Ghana",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "奥格斯堡",
+   "club": "FC Augsburg",
+   "clubId": 167,
+   "players": [
+    {
+     "no": 5,
+     "name": "Chrislain Matsima",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, Congo",
+     "valueEur": 22000000,
+     "valueText": "€22.00m"
+    },
+    {
+     "no": 40,
+     "name": "Noahkai Banks",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 19,
+     "nat": "德国",
+     "natRaw": "Germany, United States",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 20,
+     "name": "Alexis Claude-Maurice",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France, Guadeloupe",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 1,
+     "name": "Finn Dahmen",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 28,
+     "nat": "德国",
+     "natRaw": "Germany, England",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 32,
+     "name": "Fabian Rieder",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 24,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 36,
+     "name": "Mert Kömür",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 20,
+     "nat": "德国",
+     "natRaw": "Germany, Türkiye",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 30,
+     "name": "Anton Kade",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 22,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 4,
+     "name": "Han-Noah Massengo",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "法国",
+     "natRaw": "France, Congo",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 31,
+     "name": "Keven Schlotterbeck",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 17,
+     "name": "Kristijan Jakic",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 29,
+     "nat": "克罗地亚",
+     "natRaw": "Croatia",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 16,
+     "name": "Cédric Zesiger",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 34,
+     "name": "Arthur Chaves",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "巴西",
+     "natRaw": "Brazil",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "美因茨",
+   "club": "1.FSV Mainz 05",
+   "clubId": 39,
+   "players": [
+    {
+     "no": 6,
+     "name": "Kaishu Sano",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 40000000,
+     "valueText": "€40.00m"
+    },
+    {
+     "no": 48,
+     "name": "Kacper Potulski",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 18,
+     "nat": "波兰",
+     "natRaw": "Poland",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 8,
+     "name": "Paul Nebel",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 23,
+     "nat": "德国",
+     "natRaw": "Germany, Ireland",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 10,
+     "name": "Nadiem Amiri",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 29,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 17000000,
+     "valueText": "€17.00m"
+    },
+    {
+     "no": 17,
+     "name": "Benedict Hollerbach",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 19,
+     "name": "Anthony Caci",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 28,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 44,
+     "name": "Nelson Weiper",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "德国",
+     "natRaw": "Germany, Albania",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 4,
+     "name": "Stefan Posch",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 20,
+     "name": "Phillip Tietz",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 28,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 25,
+     "name": "Andreas Hanche-Olsen",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "挪威",
+     "natRaw": "Norway",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 14,
+     "name": "William Bøving",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "丹麦",
+     "natRaw": "Denmark",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 27,
+     "name": "Robin Zentner",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 31,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  },
+  {
+   "clubZh": "柏林联合",
+   "club": "1.FC Union Berlin",
+   "clubId": 89,
+   "players": [
+    {
+     "no": 14,
+     "name": "Leopold Querfeld",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 5,
+     "name": "Danilho Doekhi",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "荷兰",
+     "natRaw": "Netherlands, Suriname",
+     "valueEur": 13000000,
+     "valueText": "€13.00m"
+    },
+    {
+     "no": 4,
+     "name": "Diogo Leite",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 6,
+     "name": "Aljoscha Kemlein",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 21,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 10,
+     "name": "Ilyas Ansah",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "德国",
+     "natRaw": "Germany, Ghana",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 15,
+     "name": "Tom Rothe",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 21,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 23,
+     "name": "Andrej Ilic",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "塞尔维亚",
+     "natRaw": "Serbia",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 13,
+     "name": "András Schäfer",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "匈牙利",
+     "natRaw": "Hungary",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": 39,
+     "name": "Derrick Köhn",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 27,
+     "nat": "加纳",
+     "natRaw": "Ghana, Germany",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 9,
+     "name": "Livan Burcu",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 21,
+     "nat": "土耳其",
+     "natRaw": "Türkiye, Germany",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 11,
+     "name": "Woo-yeong Jeong",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 26,
+     "nat": "Korea",
+     "natRaw": "Korea, South",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 7,
+     "name": "Oliver Burke",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 29,
+     "nat": "苏格兰",
+     "natRaw": "Scotland",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "门兴格拉德巴赫",
+   "club": "Borussia Mönchengladbach",
+   "clubId": 18,
+   "players": [
+    {
+     "no": 27,
+     "name": "Rocco Reitz",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 36,
+     "name": "Wael Mohya",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 17,
+     "nat": "德国",
+     "natRaw": "Germany, Morocco",
+     "valueEur": 17000000,
+     "valueText": "€17.00m"
+    },
+    {
+     "no": 17,
+     "name": "Jens Castrop",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 22,
+     "nat": "Korea",
+     "natRaw": "Korea, South, Germany",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 33,
+     "name": "Moritz Nicolas",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 28,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 30,
+     "name": "Nico Elvedi",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 11,
+     "name": "Tim Kleindienst",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 30,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 29,
+     "name": "Joe Scally",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 23,
+     "nat": "美国",
+     "natRaw": "United States",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 6,
+     "name": "Yannik Engelhardt",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 25,
+     "name": "Robin Hack",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 27,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 9,
+     "name": "Franck Honorat",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 29,
+     "nat": "法国",
+     "natRaw": "France",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 26,
+     "name": "Lukas Ullrich",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 22,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 38,
+     "name": "Hugo Bolin",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 22,
+     "nat": "瑞典",
+     "natRaw": "Sweden",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "汉堡",
+   "club": "Hamburger SV",
+   "clubId": 41,
+   "players": [
+    {
+     "no": 44,
+     "name": "Luka Vuskovic",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 19,
+     "nat": "克罗地亚",
+     "natRaw": "Croatia",
+     "valueEur": 60000000,
+     "valueText": "€60.00m"
+    },
+    {
+     "no": 20,
+     "name": "Fábio Vieira",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 26,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal",
+     "valueEur": 18000000,
+     "valueText": "€18.00m"
+    },
+    {
+     "no": 6,
+     "name": "Albert Sambi Lokonga",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 26,
+     "nat": "比利时",
+     "natRaw": "Belgium, DR Congo",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 21,
+     "name": "Nicolai Remberg",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 26,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 24,
+     "name": "Nicolás Capaldo",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "阿根廷",
+     "natRaw": "Argentina, Italy",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 28,
+     "name": "Miro Muheim",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 28,
+     "nat": "瑞士",
+     "natRaw": "Switzerland",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 23,
+     "name": "Albert Grønbaek",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 25,
+     "nat": "丹麦",
+     "natRaw": "Denmark",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 38,
+     "name": "Alexander Røssing-Lelesiit",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 19,
+     "nat": "挪威",
+     "natRaw": "Norway",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 45,
+     "name": "Fábio Baldé",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 20,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal, Germany",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 11,
+     "name": "Ransford Königsdörffer",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 24,
+     "nat": "加纳",
+     "natRaw": "Ghana, Germany",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 17,
+     "name": "Warmed Omari",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "Comoros",
+     "natRaw": "Comoros, France",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 25,
+     "name": "Jordan Torunarigha",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "尼日利亚",
+     "natRaw": "Nigeria, Germany",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "科隆",
+   "club": "1.FC Köln",
+   "clubId": 3,
+   "players": [
+    {
+     "no": 13,
+     "name": "Said El Mala",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 19,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 45000000,
+     "valueText": "€45.00m"
+    },
+    {
+     "no": 16,
+     "name": "Jakub Kamiński",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 24,
+     "nat": "波兰",
+     "natRaw": "Poland",
+     "valueEur": 17000000,
+     "valueText": "€17.00m"
+    },
+    {
+     "no": 22,
+     "name": "Jahmai Simpson-Pusey",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 20,
+     "nat": "英格兰",
+     "natRaw": "England",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 9,
+     "name": "Ragnar Ache",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 27,
+     "nat": "德国",
+     "natRaw": "Germany, Ghana",
+     "valueEur": 9000000,
+     "valueText": "€9.00m"
+    },
+    {
+     "no": 6,
+     "name": "Eric Martel",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 18,
+     "name": "Ísak Jóhannesson",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 23,
+     "nat": "冰岛",
+     "natRaw": "Iceland, England",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 33,
+     "name": "Rav van den Berg",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "荷兰",
+     "natRaw": "Netherlands",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 28,
+     "name": "Sebastian Sebulonsen",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "挪威",
+     "natRaw": "Norway",
+     "valueEur": 5500000,
+     "valueText": "€5.50m"
+    },
+    {
+     "no": 29,
+     "name": "Jan Thielmann",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 5,
+     "name": "Tom Krauß",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": 39,
+     "name": "Cenk Özkacar",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "土耳其",
+     "natRaw": "Türkiye",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    },
+    {
+     "no": 32,
+     "name": "Kristoffer Lund",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "美国",
+     "natRaw": "United States, Denmark",
+     "valueEur": 4000000,
+     "valueText": "€4.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "云达不莱梅",
+   "club": "SV Werder Bremen",
+   "clubId": 86,
+   "players": [
+    {
+     "no": 31,
+     "name": "Karim Coulibaly",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 19,
+     "nat": "德国",
+     "natRaw": "Germany, Cote d'Ivoire",
+     "valueEur": 28000000,
+     "valueText": "€28.00m"
+    },
+    {
+     "no": 30,
+     "name": "Mio Backhaus",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 22,
+     "nat": "德国",
+     "natRaw": "Germany, Japan",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 20,
+     "name": "Romano Schmid",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 26,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 6,
+     "name": "Jens Stage",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 29,
+     "nat": "丹麦",
+     "natRaw": "Denmark",
+     "valueEur": 14000000,
+     "valueText": "€14.00m"
+    },
+    {
+     "no": 32,
+     "name": "Marco Friedl",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 28,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 14,
+     "name": "Senne Lynen",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 27,
+     "nat": "比利时",
+     "natRaw": "Belgium",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 7,
+     "name": "Samuel Mbangula",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 22,
+     "nat": "比利时",
+     "natRaw": "Belgium, DR Congo",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 18,
+     "name": "Cameron Puertas",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "西班牙",
+     "natRaw": "Spain",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 19,
+     "name": "Jovan Milosevic",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 20,
+     "nat": "塞尔维亚",
+     "natRaw": "Serbia",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 3,
+     "name": "Yukinari Sugawara",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 26,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 5500000,
+     "valueText": "€5.50m"
+    },
+    {
+     "no": 11,
+     "name": "Justin Njinmah",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 25,
+     "nat": "德国",
+     "natRaw": "Germany, Nigeria",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 44,
+     "name": "Victor Boniface",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 25,
+     "nat": "尼日利亚",
+     "natRaw": "Nigeria",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "沃尔夫斯堡",
+   "club": "VfL Wolfsburg",
+   "clubId": 82,
+   "players": [
+    {
+     "no": 4,
+     "name": "Konstantinos Koulierakis",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 22,
+     "nat": "希腊",
+     "natRaw": "Greece",
+     "valueEur": 25000000,
+     "valueText": "€25.00m"
+    },
+    {
+     "no": 9,
+     "name": "Mohamed Amoura",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "阿尔及利亚",
+     "natRaw": "Algeria",
+     "valueEur": 20000000,
+     "valueText": "€20.00m"
+    },
+    {
+     "no": 17,
+     "name": "Dzenan Pejcinovic",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "德国",
+     "natRaw": "Germany, Montenegro",
+     "valueEur": 15000000,
+     "valueText": "€15.00m"
+    },
+    {
+     "no": 1,
+     "name": "Kamil Grabara",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 27,
+     "nat": "波兰",
+     "natRaw": "Poland",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 6,
+     "name": "Jeanuël Belocian",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, Guadeloupe",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 26,
+     "name": "Saël Kumbedi",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 21,
+     "nat": "法国",
+     "natRaw": "France, DR Congo",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 39,
+     "name": "Patrick Wimmer",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 25,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 12000000,
+     "valueText": "€12.00m"
+    },
+    {
+     "no": 32,
+     "name": "Mattias Svanberg",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "瑞典",
+     "natRaw": "Sweden",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 10,
+     "name": "Lovro Majer",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 28,
+     "nat": "克罗地亚",
+     "natRaw": "Croatia",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 7,
+     "name": "Kento Shiogai",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 21,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 8000000,
+     "valueText": "€8.00m"
+    },
+    {
+     "no": 11,
+     "name": "Adam Daghim",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 20,
+     "nat": "丹麦",
+     "natRaw": "Denmark, Palestine",
+     "valueEur": 7500000,
+     "valueText": "€7.50m"
+    },
+    {
+     "no": 21,
+     "name": "Joakim Maehle",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 29,
+     "nat": "丹麦",
+     "natRaw": "Denmark",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    }
+   ]
+  },
+  {
+   "clubZh": "海登海姆",
+   "club": "1.FC Heidenheim 1846",
+   "clubId": 2036,
+   "players": [
+    {
+     "no": 22,
+     "name": "Arijon Ibrahimovic",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 20,
+     "nat": "德国",
+     "natRaw": "Germany, Kosovo",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 41,
+     "name": "Diant Ramaj",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany, Kosovo",
+     "valueEur": 7000000,
+     "valueText": "€7.00m"
+    },
+    {
+     "no": 8,
+     "name": "Eren Dinkçi",
+     "pos": "右边锋",
+     "posRaw": "Right Winger",
+     "age": 24,
+     "nat": "土耳其",
+     "natRaw": "Türkiye, Germany",
+     "valueEur": 6000000,
+     "valueText": "€6.00m"
+    },
+    {
+     "no": 26,
+     "name": "Hennes Behrens",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 21,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 3,
+     "name": "Jan Schöppner",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 27,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 18,
+     "name": "Marvin Pieringer",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 26,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 6,
+     "name": "Patrick Mainka",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 31,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 25,
+     "name": "Leonidas Stergiou",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 24,
+     "nat": "瑞士",
+     "natRaw": "Switzerland, Greece",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 30,
+     "name": "Niklas Dorsch",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 28,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 23,
+     "name": "Omar Traoré",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 28,
+     "nat": "德国",
+     "natRaw": "Germany, Togo",
+     "valueEur": 2000000,
+     "valueText": "€2.00m"
+    },
+    {
+     "no": 20,
+     "name": "Luca Kerber",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 2000000,
+     "valueText": "€2.00m"
+    },
+    {
+     "no": 4,
+     "name": "Tim Siersleben",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 26,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 1800000,
+     "valueText": "€1.80m"
+    }
+   ]
+  },
+  {
+   "clubZh": "圣保利",
+   "club": "FC St. Pauli",
+   "clubId": 35,
+   "players": [
+    {
+     "no": 16,
+     "name": "Joel Chima Fujita",
+     "pos": "中场",
+     "posRaw": "Central Midfield",
+     "age": 24,
+     "nat": "日本",
+     "natRaw": "Japan, Nigeria",
+     "valueEur": 10000000,
+     "valueText": "€10.00m"
+    },
+    {
+     "no": 8,
+     "name": "Eric Smith",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 29,
+     "nat": "瑞典",
+     "natRaw": "Sweden",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 6,
+     "name": "James Sands",
+     "pos": "后腰",
+     "posRaw": "Defensive Midfield",
+     "age": 25,
+     "nat": "美国",
+     "natRaw": "United States",
+     "valueEur": 5000000,
+     "valueText": "€5.00m"
+    },
+    {
+     "no": 22,
+     "name": "Nikola Vasilj",
+     "pos": "门将",
+     "posRaw": "Goalkeeper",
+     "age": 30,
+     "nat": "波黑",
+     "natRaw": "Bosnia-Herzegovina, Croatia",
+     "valueEur": 4500000,
+     "valueText": "€4.50m"
+    },
+    {
+     "no": 11,
+     "name": "Arkadiusz Pyrka",
+     "pos": "右后卫",
+     "posRaw": "Right-Back",
+     "age": 23,
+     "nat": "波兰",
+     "natRaw": "Poland",
+     "valueEur": 3500000,
+     "valueText": "€3.50m"
+    },
+    {
+     "no": 15,
+     "name": "Tomoya Ando",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 27,
+     "nat": "日本",
+     "natRaw": "Japan",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 10,
+     "name": "Danel Sinani",
+     "pos": "前腰",
+     "posRaw": "Attacking Midfield",
+     "age": 29,
+     "nat": "Luxembourg",
+     "natRaw": "Luxembourg, Serbia",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 19,
+     "name": "Martijn Kaars",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 27,
+     "nat": "荷兰",
+     "natRaw": "Netherlands",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 27,
+     "name": "Andréas Hountondji",
+     "pos": "中锋",
+     "posRaw": "Centre-Forward",
+     "age": 23,
+     "nat": "Benin",
+     "natRaw": "Benin, France",
+     "valueEur": 3000000,
+     "valueText": "€3.00m"
+    },
+    {
+     "no": 4,
+     "name": "David Nemeth",
+     "pos": "中后卫",
+     "posRaw": "Centre-Back",
+     "age": 25,
+     "nat": "奥地利",
+     "natRaw": "Austria",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 23,
+     "name": "Louis Oppie",
+     "pos": "左后卫",
+     "posRaw": "Left-Back",
+     "age": 24,
+     "nat": "德国",
+     "natRaw": "Germany",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    },
+    {
+     "no": 28,
+     "name": "Mathias Pereira Lage",
+     "pos": "左边锋",
+     "posRaw": "Left Winger",
+     "age": 29,
+     "nat": "葡萄牙",
+     "natRaw": "Portugal, France",
+     "valueEur": 2500000,
+     "valueText": "€2.50m"
+    }
+   ]
+  }
+ ]
+}

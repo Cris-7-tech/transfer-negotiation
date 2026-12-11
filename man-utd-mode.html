@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>曼联模式 · 转会谈判：关窗倒计时</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --red: #da291c;
+        --red-dark: #a3160e;
+        --red-bright: #e5322d;
+        --gold: #f5b921;
+        --bg: #f3f3f5;
+        --surface: #ffffff;
+        --surface-2: #ececf0;
+        --ink: #17171c;
+        --ink-2: #55555f;
+        --line: #dddde3;
+        --green: #177245;
+        --green-bg: #e3f2e9;
+        --amber-bg: #fdf0d7;
+        --amber-ink: #7a5200;
+        --red-bg: #fdeceb;
+        --dash-bg: rgba(255,255,255,.92);
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121215;
+          --surface: #1d1d22;
+          --surface-2: #26262d;
+          --ink: #f2f2f5;
+          --ink-2: #a7a7b3;
+          --line: #34343d;
+          --green: #4cc983;
+          --green-bg: #173527;
+          --amber-bg: #3a2d10;
+          --amber-ink: #f0c569;
+          --red-bg: #3d1713;
+          --dash-bg: rgba(18,18,21,.92);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+        line-height: 1.55;
+      }
+      main { max-width: 1080px; margin: 0 auto; padding: 0 16px 40px; }
+
+      /* ---------- sticky dashboard ---------- */
+      .dash {
+        position: sticky; top: 0; z-index: 20;
+        background: var(--dash-bg);
+        backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        border-bottom: 3px solid var(--red);
+      }
+      .dash-inner {
+        max-width: 1080px; margin: 0 auto; padding: 10px 16px 12px;
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;
+      }
+      .stat { text-align: center; }
+      .stat .label { display: block; font-size: 11px; color: var(--ink-2); letter-spacing: .04em; }
+      .stat .value { display: block; font-size: clamp(16px, 4.6vw, 22px); font-weight: 900; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .stat .value.red { color: var(--red-bright); }
+      .daybar { grid-column: 1 / -1; height: 6px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+      .daybar > div { height: 100%; background: var(--red); border-radius: 99px; transition: width .4s ease; }
+      @media (prefers-reduced-motion: reduce) { .daybar > div { transition: none; } }
+
+      /* ---------- intro ---------- */
+      .intro { padding: 22px 0 4px; }
+      .intro h1 { font-size: clamp(26px, 6vw, 38px); font-weight: 900; margin: 0 0 6px; line-height: 1.2; }
+      .intro h1 .accent { color: var(--red-bright); }
+      .intro p { margin: 0 0 12px; color: var(--ink-2); font-size: 15px; max-width: 640px; }
+      .needs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+      .needs .needs-label { font-size: 13px; font-weight: 700; color: var(--ink-2); }
+      .chip {
+        background: var(--red); color: #fff; font-weight: 700; font-size: 13px;
+        padding: 5px 12px; border-radius: 99px;
+      }
+      .chip.done { background: var(--green); }
+      .rules { font-size: 13px; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 0 0 6px; }
+      .rules b { color: var(--ink); }
+      .intro-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+
+      /* ---------- buttons ---------- */
+      button { font: inherit; cursor: pointer; border: 0; border-radius: 12px; }
+      .btn-primary {
+        background: var(--red); color: #fff; font-weight: 700; font-size: 16px;
+        min-height: 48px; padding: 0 22px;
+      }
+      .btn-primary:active { background: var(--red-dark); }
+      .btn-primary:disabled { background: var(--surface-2); color: var(--ink-2); cursor: not-allowed; }
+      .btn-ghost {
+        background: var(--surface); color: var(--ink); border: 1.5px solid var(--line);
+        font-weight: 700; font-size: 14px; min-height: 48px; padding: 0 16px;
+      }
+      .btn-ghost:disabled { color: var(--ink-2); cursor: not-allowed; opacity: .6; }
+      .btn-dark {
+        background: var(--ink); color: var(--bg); font-weight: 700; font-size: 14px;
+        min-height: 48px; padding: 0 18px;
+      }
+
+      /* ---------- verdict ---------- */
+      .verdict {
+        margin-top: 20px; border-radius: 16px; padding: 20px;
+        background: var(--surface); border: 2px solid var(--red);
+      }
+      .verdict h2 { margin: 0 0 8px; font-size: 22px; font-weight: 900; }
+      .verdict .grade { font-size: 17px; font-weight: 700; margin: 0 0 10px; }
+      .verdict .grade b { color: var(--red-bright); }
+      .verdict ul { margin: 0; padding-left: 20px; color: var(--ink-2); font-size: 14px; }
+      .verdict ul b { color: var(--ink); }
+
+      /* ---------- player cards ---------- */
+      .group-title {
+        font-size: 20px; font-weight: 900; margin: 30px 0 12px;
+        display: flex; align-items: baseline; gap: 10px;
+      }
+      .group-title .en { font-size: 12px; font-weight: 700; color: var(--ink-2); letter-spacing: .14em; }
+      .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+      @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 980px) { .grid { grid-template-columns: 1fr 1fr 1fr; } }
+
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+        padding: 16px; display: flex; flex-direction: column; gap: 10px;
+      }
+      .card.signed { border-color: var(--green); border-width: 2px; }
+      .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+      .pos-tag { background: var(--ink); color: var(--bg); font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 6px; }
+      .card.signed .pos-tag { background: var(--green); color: #fff; }
+      .club { font-size: 13px; color: var(--ink-2); text-align: right; }
+      .card h3 { margin: 0; font-size: 22px; font-weight: 900; line-height: 1.25; }
+      .statline { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--ink-2); }
+      .statline b { color: var(--ink); font-variant-numeric: tabular-nums; }
+      .price-row { display: flex; gap: 10px; }
+      .price-box { flex: 1; background: var(--surface-2); border-radius: 12px; padding: 8px 12px; }
+      .price-box .plabel { display: block; font-size: 11px; color: var(--ink-2); }
+      .price-box .pvalue { font-size: 20px; font-weight: 900; font-variant-numeric: tabular-nums; }
+      .price-box.counter .pvalue { color: var(--red-bright); }
+      .hint {
+        margin: 0; font-size: 13px; background: var(--amber-bg); color: var(--amber-ink);
+        border-radius: 10px; padding: 8px 12px; display: none;
+      }
+      .hint.show { display: block; }
+      .msg { margin: 0; font-size: 14px; border-radius: 10px; padding: 8px 12px; display: none; }
+      .msg.show { display: block; }
+      .msg.info { background: var(--surface-2); }
+      .msg.warn { background: var(--red-bg); }
+      .msg.good { background: var(--green-bg); color: var(--green); font-weight: 700; }
+      .floor-line { margin: 0; font-size: 13px; color: var(--ink-2); display: none; }
+      .floor-line.show { display: block; }
+      .floor-line b { color: var(--ink); }
+      .offer-row { display: flex; gap: 8px; margin-top: auto; }
+      .offer-wrap { position: relative; flex: 1; }
+      .offer-wrap .pound {
+        position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
+        font-weight: 700; color: var(--ink-2); pointer-events: none;
+      }
+      .offer-wrap input {
+        width: 100%; min-height: 48px; border: 1.5px solid var(--line); border-radius: 12px;
+        background: var(--surface); color: var(--ink);
+        font: inherit; font-size: 16px; font-weight: 700; padding: 0 34px 0 28px;
+      }
+      .offer-wrap .unit {
+        position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+        font-size: 13px; color: var(--ink-2); pointer-events: none;
+      }
+      .offer-wrap input:focus { outline: 2px solid var(--red); outline-offset: 0; border-color: var(--red); }
+      .offer-wrap input:disabled { opacity: .5; }
+      .scout-btn { width: 100%; }
+      .signed-banner {
+        background: var(--green-bg); color: var(--green); font-weight: 900; font-size: 16px;
+        border-radius: 10px; padding: 10px 12px; text-align: center; display: none;
+      }
+      .card.signed .signed-banner { display: block; }
+      .card.signed .offer-row, .card.signed .scout-btn { display: none; }
+
+      /* ---------- signed list & sell ---------- */
+      .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin-top: 14px; }
+      .panel h2 { margin: 0 0 6px; font-size: 20px; font-weight: 900; }
+      .panel .sub { margin: 0 0 12px; font-size: 13px; color: var(--ink-2); }
+      .signed-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+      .signed-list li {
+        display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap;
+        background: var(--surface-2); border-radius: 10px; padding: 10px 14px; font-size: 14px;
+      }
+      .signed-list .who { font-weight: 700; }
+      .signed-list .fee { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+      .signed-list .fee b { color: var(--ink); }
+      .empty-note { color: var(--ink-2); font-size: 14px; margin: 0; }
+      .interim { margin: 12px 0 0; font-size: 14px; font-weight: 700; display: none; }
+      .interim.show { display: block; }
+
+      .sell-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      @media (min-width: 640px) { .sell-grid { grid-template-columns: repeat(3, 1fr); } }
+      .sell-card { background: var(--surface-2); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+      .sell-card .sname { font-size: 18px; font-weight: 900; }
+      .sell-card .sprice { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+      .sell-card .sprice b { color: var(--ink); }
+      .sell-card button { margin-top: 6px; }
+      .sell-card.sold { opacity: .55; }
+      .sell-card .sold-tag { font-weight: 900; color: var(--green); font-size: 15px; display: none; }
+      .sell-card.sold .sold-tag { display: block; }
+      .sell-card.sold button { display: none; }
+
+      footer { margin-top: 34px; }
+      footer p { font-size: 12px; color: var(--ink-2); margin: 0; line-height: 1.7; }
+    </style>
+  </head>
+  <body>
+    <div class="dash" role="region" aria-label="俱乐部状态">
+      <div class="dash-inner">
+        <div class="stat"><span class="label">剩余预算</span><span class="value red" id="d-budget">£180m</span></div>
+        <div class="stat"><span class="label">工资空间 / 周</span><span class="value" id="d-wage">£700k</span></div>
+        <div class="stat"><span class="label">剩余天数</span><span class="value" id="d-days">42 天</span></div>
+        <div class="stat"><span class="label">球探点数</span><span class="value" id="d-scout">12</span></div>
+        <div class="daybar" aria-hidden="true"><div id="d-daybar" style="width:0%"></div></div>
+      </div>
+    </div>
+
+    <main>
+      <section class="intro">
+        <h1>曼联转会谈判：<span class="accent">第一笔签约</span></h1>
+        <p>2026 年 7 月夏窗开启。你是曼联的体育总监，手握 £180m 预算，要在 42 天里为球队补上最缺的三个位置。跟卖家俱乐部一轮轮砍价——出价太低会被直接拒绝，太高又浪费预算。</p>
+        <div class="needs" id="needs-row">
+          <span class="needs-label">引援需求：</span>
+        </div>
+        <p class="rules">玩法：点开目标球员，输入报价（单位 £m）点「出价」。卖家会还价，还价只会往底价方向降、不会低于底价；你的报价追上还价即成交，按你的报价付款。<b>每次出价消耗 2 天</b>，42 天用完窗口关闭。<b>「考察」消耗 1 点球探点数</b>，能打听到对方底价的大致比例。</p>
+        <div class="intro-actions">
+          <button type="button" class="btn-dark" id="btn-end">结束转会窗，看总结</button>
+          <button type="button" class="btn-ghost" id="btn-reset">重新开始</button>
+          <a href="index.html" class="btn-ghost" style="display:inline-flex;align-items:center;text-decoration:none;">← 返回主游戏</a>
+        </div>
+      </section>
+
+      <section class="verdict" id="verdict" hidden>
+        <h2 id="verdict-title">转会窗总结</h2>
+        <p class="grade" id="verdict-grade"></p>
+        <ul id="verdict-list"></ul>
+        <div class="intro-actions">
+          <button type="button" class="btn-primary" id="btn-reset-2">再玩一局</button>
+        </div>
+      </section>
+
+      <div id="groups"></div>
+
+      <section class="panel" aria-label="已签约球员">
+        <h2>已签约</h2>
+        <p class="sub">签下的球员会即时从预算里扣转会费、从工资空间里扣周薪。</p>
+        <ul class="signed-list" id="signed-list"></ul>
+        <p class="empty-note" id="signed-empty">还没有签约——去跟上面的目标谈一谈吧。</p>
+        <p class="interim" id="interim"></p>
+      </section>
+
+      <section class="panel" aria-label="可卖回血">
+        <h2>可卖回血</h2>
+        <p class="sub">预算不够用？曼联队里这三名球员可以出售：挂牌要价 £75m，但买家只肯按底价 £57m 左右成交。卖掉一人就能回血 £57m，为重建腾出预算。</p>
+        <div class="sell-grid" id="sell-grid"></div>
+      </section>
+
+      <footer>
+        <p>数据来自 Cris 的转会谈判游戏 data.js（2026年7月夏窗设定）；这是「曼联模式」小游戏，谈判还价规则是简化版，不是主游戏引擎的完整逻辑。</p>
+      </footer>
+    </main>
+
+    <script>
+      var PLAYERS = [
+        { id: "kane",      pos: "中锋", name: "哈里·凯恩",       club: "拜仁慕尼黑", age: 33, ask: 60, floor: 44.2, wage: 400, apps: 31, goals: 36,   rating: "7.98" },
+        { id: "guirassy",  pos: "中锋", name: "塞尔胡·吉拉西",   club: "多特蒙德",   age: 30, ask: 32, floor: 23.5, wage: 148, apps: 33, goals: 17,   rating: "7.06" },
+        { id: "maignan",   pos: "门将", name: "迈克·迈尼昂",     club: "AC米兰",     age: 31, ask: 20, floor: 13.5, wage: 105, apps: 37, goals: null, rating: "7.25" },
+        { id: "garcia",    pos: "门将", name: "霍安·加西亚",     club: "巴塞罗那",   age: 25, ask: 45, floor: 30.5, wage: 102, apps: 30, goals: null, rating: "7.73" },
+        { id: "locatelli", pos: "后腰", name: "曼努埃尔·洛卡特利", club: "尤文图斯", age: 28, ask: 25, floor: 18.3, wage: 110, apps: 35, goals: null, rating: "7.33" },
+        { id: "rodri",     pos: "后腰", name: "罗德里",           club: "曼城",       age: 30, ask: 50, floor: 36.0, wage: 220, apps: 21, goals: null, rating: "7.40" }
+      ];
+      var SELLABLES = [
+        { id: "sesko",  name: "塞斯科" },
+        { id: "mbeumo", name: "姆贝乌莫" },
+        { id: "cunha",  name: "库尼亚" }
+      ];
+      var SELL_ASK = 75, SELL_FLOOR = 57;
+      var TOTAL_DAYS = 42, DAYS_PER_OFFER = 2, START_BUDGET = 180, START_WAGE = 700, START_SCOUT = 12;
+      var POS_EN = { "中锋": "STRIKER", "门将": "GOALKEEPER", "后腰": "DEFENSIVE MIDFIELD" };
+      var POS_ORDER = ["中锋", "门将", "后腰"];
+
+      var state;
+      function round1(n) { return Math.round(n * 10) / 10; }
+      function fmtM(n) { return "£" + round1(n) + "m"; }
+
+      function resetGame() {
+        state = {
+          budget: START_BUDGET, wageRoom: START_WAGE, daysUsed: 0, scout: START_SCOUT,
+          signed: [], sold: [], over: false, endReason: "",
+          ps: {}
+        };
+        PLAYERS.forEach(function (p) {
+          state.ps[p.id] = { counter: p.ask, scouted: false, signed: false, fee: null, msg: "", msgType: "info" };
+        });
+        render();
+        document.getElementById("verdict").hidden = true;
+      }
+
+      function byId(id) { return document.getElementById(id); }
+      function playerById(id) {
+        for (var i = 0; i < PLAYERS.length; i++) if (PLAYERS[i].id === id) return PLAYERS[i];
+        return null;
+      }
+
+      function scoutHintPct(p) { return Math.round(p.floor / p.ask * 100); }
+
+      function makeOffer(id) {
+        if (state.over) return;
+        var p = playerById(id), ps = state.ps[id];
+        if (ps.signed) return;
+        var input = byId("offer-" + id);
+        var offer = parseFloat(input.value);
+        if (isNaN(offer) || offer <= 0) {
+          ps.msg = "先输入一个有效的报价（单位：£m），再点出价。";
+          ps.msgType = "warn"; render(); return;
+        }
+        offer = round1(offer);
+        if (offer > state.budget) {
+          ps.msg = "预算不够：你只剩 " + fmtM(state.budget) + "，报不出 " + fmtM(offer) + "。可以先去「可卖回血」卖人，或者换个目标。";
+          ps.msgType = "warn"; render(); return;
+        }
+        if (p.wage > state.wageRoom) {
+          ps.msg = "工资空间不够：他的周薪要 £" + p.wage + "k，你只剩 £" + state.wageRoom + "k/周 的空间。";
+          ps.msgType = "warn"; render(); return;
+        }
+
+        state.daysUsed += DAYS_PER_OFFER;
+
+        if (offer >= ps.counter) {
+          ps.signed = true; ps.fee = offer;
+          state.budget = round1(state.budget - offer);
+          state.wageRoom -= p.wage;
+          state.signed.push({ id: p.id, name: p.name, pos: p.pos, fee: offer, wage: p.wage, ask: p.ask });
+          ps.msg = "成交！" + p.club + " 接受了 " + fmtM(offer) + " 的报价，" + p.name + " 是曼联的人了。";
+          ps.msgType = "good";
+        } else if (offer < p.floor) {
+          ps.msg = p.club + " 直接拒绝：" + fmtM(offer) + " 远低于他们的心理价位，对方放话——这个价格连谈都不用谈。（已耗 2 天）";
+          ps.msgType = "warn";
+        } else {
+          var nc = Math.max(p.floor, Math.round((ps.counter + offer) / 2 * 0.98));
+          if (nc >= ps.counter && ps.counter > p.floor) nc = Math.max(p.floor, round1(ps.counter - 1));
+          ps.counter = round1(nc);
+          ps.msg = p.club + " 还价 " + fmtM(ps.counter) + "。你的报价追上还价就能成交。（已耗 2 天）";
+          ps.msgType = "info";
+        }
+
+        if (!state.over) {
+          if (state.signed.length === PLAYERS.length) endWindow("六名目标全部拿下");
+          else if (state.daysUsed >= TOTAL_DAYS) endWindow("42 天用完，窗口关闭");
+        }
+        render();
+      }
+
+      function scoutPlayer(id) {
+        if (state.over) return;
+        var ps = state.ps[id];
+        if (ps.scouted || ps.signed || state.scout <= 0) return;
+        state.scout -= 1;
+        ps.scouted = true;
+        render();
+      }
+
+      function sellPlayer(id) {
+        if (state.over) return;
+        if (state.sold.indexOf(id) >= 0) return;
+        state.sold.push(id);
+        state.budget = round1(state.budget + SELL_FLOOR);
+        render();
+      }
+
+      function endWindow(reason) {
+        state.over = true;
+        state.endReason = reason;
+        showVerdict();
+      }
+
+      function verdictData() {
+        var spent = 0, askSum = 0, covered = {};
+        state.signed.forEach(function (s) { spent = round1(spent + s.fee); askSum = round1(askSum + s.ask); covered[s.pos] = true; });
+        var saved = round1(askSum - spent);
+        var coveredCount = POS_ORDER.filter(function (pos) { return covered[pos]; }).length;
+        var grade, line;
+        if (state.signed.length === 0) {
+          grade = "F 级"; line = "窗口关闭，颗粒无收——这个夏窗白忙了。";
+        } else if (coveredCount === 3) {
+          grade = "S 级"; line = saved >= 15 ? "三个位置全部补强，还一共砍下了 " + fmtM(saved) + "，堪称梦幻夏窗！" : "三个位置全部补强，任务圆满完成！";
+        } else if (state.signed.length >= 2) {
+          grade = "A 级"; line = "拿下 " + state.signed.length + " 名球员，补强了 " + coveredCount + " 个位置，算是个不错的窗口。";
+        } else {
+          grade = "B 级"; line = "第一笔签约到手了，但三个位置只补上 " + coveredCount + " 个，重建才刚开始。";
+        }
+        return { spent: spent, askSum: askSum, saved: saved, covered: covered, coveredCount: coveredCount, grade: grade, line: line };
+      }
+
+      function showVerdict() {
+        var v = verdictData();
+        byId("verdict-title").textContent = state.endReason ? "转会窗总结（" + state.endReason + "）" : "转会窗总结";
+        byId("verdict-grade").innerHTML = "评级：<b>" + v.grade + "</b> —— " + v.line;
+        var items = [];
+        items.push("共签约 <b>" + state.signed.length + " 人</b>，总花费 <b>" + fmtM(v.spent) + "</b>（初始预算 £180m，剩余 " + fmtM(state.budget) + "）");
+        if (state.signed.length > 0) items.push("对比要价总和 " + fmtM(v.askSum) + "，砍价共省下 <b>" + fmtM(v.saved) + "</b>");
+        items.push("补强位置：" + POS_ORDER.map(function (pos) { return pos + (v.covered[pos] ? " ✓" : " ✗"); }).join(" · "));
+        items.push("工资空间剩余 <b>£" + state.wageRoom + "k/周</b>；出售球员回血 <b>" + fmtM(state.sold.length * SELL_FLOOR) + "</b>（" + state.sold.length + " 人）");
+        byId("verdict-list").innerHTML = items.map(function (t) { return "<li>" + t + "</li>"; }).join("");
+        var box = byId("verdict");
+        box.hidden = false;
+        box.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      function cardHTML(p) {
+        var ps = state.ps[p.id];
+        var stats = p.apps + " 场" + (p.goals !== null ? " · " + p.goals + " 球" : "出场");
+        var hint = "";
+        if (ps.scouted && !ps.signed) {
+          hint = '<p class="hint show">球探报告：' + p.club + ' 的底价大约在要价的 <b>' + scoutHintPct(p) + "%</b> 左右——报价压到这个区间附近，就有机会谈成。</p>";
+        }
+        var floorLine = "";
+        if (ps.signed) {
+          floorLine = '<p class="floor-line show">成交后揭晓：' + p.club + ' 的底价其实是 <b>' + fmtM(p.floor) + "</b>。</p>";
+        }
+        var disabled = state.over || ps.signed ? " disabled" : "";
+        return '' +
+        '<article class="card' + (ps.signed ? " signed" : "") + '">' +
+          '<div class="card-top"><span class="pos-tag">' + p.pos + '</span><span class="club">' + p.club + " · " + p.age + " 岁</span></div>" +
+          "<h3>" + p.name + "</h3>" +
+          '<div class="statline"><span>上赛季 <b>' + stats + '</b></span><span>评分 <b>' + p.rating + '</b></span><span>周薪 <b>£' + p.wage + "k</b></span></div>" +
+          '<div class="price-row">' +
+            '<div class="price-box"><span class="plabel">要价</span><span class="pvalue">' + fmtM(p.ask) + "</span></div>" +
+            '<div class="price-box counter"><span class="plabel">' + (ps.signed ? "成交价" : "对方还价") + '</span><span class="pvalue">' + fmtM(ps.signed ? ps.fee : ps.counter) + "</span></div>" +
+          "</div>" +
+          hint +
+          '<p class="msg ' + ps.msgType + (ps.msg ? " show" : "") + '">' + ps.msg + "</p>" +
+          floorLine +
+          '<div class="signed-banner">已签约 · ' + fmtM(ps.fee || 0) + "</div>" +
+          '<div class="offer-row">' +
+            '<div class="offer-wrap"><span class="pound">£</span><input type="number" inputmode="decimal" min="0" step="0.5" id="offer-' + p.id + '" placeholder="输入报价" aria-label="对' + p.name + '的报价（单位 £m）"' + disabled + '><span class="unit">m</span></div>' +
+            '<button type="button" class="btn-primary" data-offer="' + p.id + '"' + disabled + ">出价</button>" +
+          "</div>" +
+          '<button type="button" class="btn-ghost scout-btn" data-scout="' + p.id + '"' + (state.over || ps.scouted || ps.signed || state.scout <= 0 ? " disabled" : "") + ">" +
+            (ps.scouted ? "已考察（底价约要价的 " + scoutHintPct(p) + "%）" : "考察（消耗 1 点球探点数）") +
+          "</button>" +
+        "</article>";
+      }
+
+      function render() {
+        // preserve typed offers across re-render
+        var typed = {};
+        PLAYERS.forEach(function (p) {
+          var el = byId("offer-" + p.id);
+          if (el) typed[p.id] = el.value;
+        });
+
+        byId("d-budget").textContent = fmtM(state.budget);
+        byId("d-wage").textContent = "£" + state.wageRoom + "k";
+        byId("d-days").textContent = Math.max(0, TOTAL_DAYS - state.daysUsed) + " 天";
+        byId("d-scout").textContent = state.scout;
+        byId("d-daybar").style.width = Math.min(100, state.daysUsed / TOTAL_DAYS * 100) + "%";
+
+        // needs chips
+        var covered = {};
+        state.signed.forEach(function (s) { covered[s.pos] = true; });
+        byId("needs-row").innerHTML = '<span class="needs-label">引援需求：</span>' + POS_ORDER.map(function (pos) {
+          return '<span class="chip' + (covered[pos] ? " done" : "") + '">' + pos + (covered[pos] ? " ✓" : "") + "</span>";
+        }).join("");
+
+        // player groups
+        var html = "";
+        POS_ORDER.forEach(function (pos) {
+          html += '<h2 class="group-title">' + pos + '目标 <span class="en">' + POS_EN[pos] + "</span></h2>";
+          html += '<div class="grid">' + PLAYERS.filter(function (p) { return p.pos === pos; }).map(cardHTML).join("") + "</div>";
+        });
+        byId("groups").innerHTML = html;
+
+        // signed list
+        var list = byId("signed-list");
+        list.innerHTML = state.signed.map(function (s) {
+          return '<li><span class="who">' + s.name + "（" + s.pos + '）</span><span class="fee">成交 <b>' + fmtM(s.fee) + "</b> · 周薪 £" + s.wage + "k</span></li>";
+        }).join("");
+        byId("signed-empty").style.display = state.signed.length ? "none" : "block";
+        var interim = byId("interim");
+        if (state.signed.length > 0 && !state.over) {
+          var v = verdictData();
+          interim.textContent = "目前战绩：已花 " + fmtM(v.spent) + " / 预算 £180m，对比要价省下 " + fmtM(v.saved) + "，补强了 " + v.coveredCount + " / 3 个位置。";
+          interim.classList.add("show");
+        } else {
+          interim.classList.remove("show");
+        }
+
+        // sell grid
+        byId("sell-grid").innerHTML = SELLABLES.map(function (s) {
+          var sold = state.sold.indexOf(s.id) >= 0;
+          return '<div class="sell-card' + (sold ? " sold" : "") + '">' +
+            '<span class="sname">' + s.name + "</span>" +
+            '<span class="sprice">要价 <b>' + fmtM(SELL_ASK) + "</b> · 底价约 <b>" + fmtM(SELL_FLOOR) + "</b></span>" +
+            '<span class="sold-tag">已出售 · 回血 ' + fmtM(SELL_FLOOR) + "</span>" +
+            '<button type="button" class="btn-ghost" data-sell="' + s.id + '"' + (state.over ? " disabled" : "") + ">出售（+" + fmtM(SELL_FLOOR) + "）</button>" +
+          "</div>";
+        }).join("");
+
+        byId("btn-end").disabled = state.over;
+
+        // restore typed offers + rebind
+        PLAYERS.forEach(function (p) {
+          var el = byId("offer-" + p.id);
+          if (el && typed[p.id]) el.value = typed[p.id];
+        });
+        bindButtons();
+      }
+
+      function bindButtons() {
+        var offerBtns = document.querySelectorAll("[data-offer]");
+        for (var i = 0; i < offerBtns.length; i++) {
+          offerBtns[i].addEventListener("click", function () { makeOffer(this.getAttribute("data-offer")); });
+        }
+        var scoutBtns = document.querySelectorAll("[data-scout]");
+        for (var j = 0; j < scoutBtns.length; j++) {
+          scoutBtns[j].addEventListener("click", function () { scoutPlayer(this.getAttribute("data-scout")); });
+        }
+        var sellBtns = document.querySelectorAll("[data-sell]");
+        for (var k = 0; k < sellBtns.length; k++) {
+          sellBtns[k].addEventListener("click", function () { sellPlayer(this.getAttribute("data-sell")); });
+        }
+        var inputs = document.querySelectorAll(".offer-wrap input");
+        for (var m = 0; m < inputs.length; m++) {
+          inputs[m].addEventListener("keydown", function (e) {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              makeOffer(this.id.replace("offer-", ""));
+            }
+          });
+        }
+      }
+
+      byId("btn-end").addEventListener("click", function () { if (!state.over) { endWindow("你主动结束了转会窗"); render(); } });
+      byId("btn-reset").addEventListener("click", resetGame);
+      byId("btn-reset-2").addEventListener("click", function () { resetGame(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+
+      resetGame();
+    </script>
+  </body>
+</html>
